@@ -4,9 +4,9 @@
     "net10.0": {
       "CrissCross": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "raBT6s/9664FkwFXiaJS/X7KQWcJGyDPwtq3s7sdMG8B7aSNGWfeGMZrsi6Jex/1qa8h0c4WjEI97lCLeGKEbw==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "OeNrqSWuIyVGkE6CH7GULMzSVIFpQyejFo15fpBlL8KdwHKRmR1NU6F/yOQq6RdNwIUv/NHhLLfo0rBmaNN9Ew==",
         "dependencies": {
           "ReactiveList": "5.5.0",
           "ReactiveUI": "26.0.1",
