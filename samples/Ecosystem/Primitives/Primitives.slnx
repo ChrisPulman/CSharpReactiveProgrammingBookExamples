@@ -1,0 +1,1 @@
+<Solution><Project Path="Lessons/Lessons.csproj"/><Project Path="CoreOnly/CoreOnly.csproj"/><Project Path="AsyncCoreOnly/AsyncCoreOnly.csproj"/><Project Path="ReactiveTrack/ReactiveTrack.csproj"/><Project Path="Tests/Tests.csproj"/></Solution>

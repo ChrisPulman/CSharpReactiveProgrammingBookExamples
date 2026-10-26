@@ -1,0 +1,85 @@
+<Solution>
+  <Folder Name="/Group01/">
+    <Project Path="Group01/Cache/Cache.csproj" />
+    <Project Path="Group01/Core/Core.csproj" />
+    <Project Path="Group01/GeneratedClient.Aot/GeneratedClient.Aot.csproj" />
+    <Project Path="Group01/Primitives/Primitives.csproj" />
+    <Project Path="Group01/Views.Tests/Views.Tests.csproj" />
+    <Project Path="Group01/Views/Views.csproj" />
+  </Folder>
+  <Folder Name="/Group02/">
+    <Project Path="Group02/Industrial/Industrial.csproj" />
+    <Project Path="Group02/Primitives/Primitives.csproj" />
+    <Project Path="Group02/State/State.csproj" />
+  </Folder>
+  <Folder Name="/Group02/Industrial/" />
+  <Folder Name="/Group02/Industrial/S7/">
+    <Project Path="Group02/Industrial/S7/BookListing39.csproj" />
+  </Folder>
+  <Folder Name="/Group02/Primitives/" />
+  <Folder Name="/Group02/Primitives/Demo/">
+    <Project Path="Group02/Primitives/Demo/Primitives.Demo.csproj" />
+  </Folder>
+  <Folder Name="/Group02/Primitives/Tests/">
+    <Project Path="Group02/Primitives/Tests/Primitives.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/">
+    <Project Path="Group02/ReactiveUI/ReactiveUI.Listings.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/Blazor/">
+    <Project Path="Group02/ReactiveUI/Blazor/ReactiveUI.Blazor.Listings.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/Blazor/Tests/">
+    <Project Path="Group02/ReactiveUI/Blazor/Tests/ReactiveUI.Blazor.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/Tests/">
+    <Project Path="Group02/ReactiveUI/Tests/ReactiveUI.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/Wpf/">
+    <Project Path="Group02/ReactiveUI/Wpf/ReactiveUI.Wpf.Listings.csproj" />
+  </Folder>
+  <Folder Name="/Group02/ReactiveUI/Wpf/Tests/">
+    <Project Path="Group02/ReactiveUI/Wpf/Tests/ReactiveUI.Wpf.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Group03/">
+    <Project Path="Group03/Industrial/Industrial.csproj" />
+    <Project Path="Group03/Streams/Streams.csproj" />
+  </Folder>
+  <Folder Name="/Group03/Industrial/" />
+  <Folder Name="/Group03/Industrial/Core/">
+    <Project Path="Group03/Industrial/Core/Industrial.Core.csproj" />
+  </Folder>
+  <Folder Name="/Group03/Streams/" />
+  <Folder Name="/Group03/Streams/Production/">
+    <Project Path="Group03/Streams/Production/Streams.Core.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/">
+    <Project Path="Group03/UI/Core/Core.csproj" />
+    <Project Path="Group03/UI/Platforms/Platforms.csproj" />
+    <Project Path="Group03/UI/Validation/Validation.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/Core/" />
+  <Folder Name="/Group03/UI/Core/Library/">
+    <Project Path="Group03/UI/Core/Library/UiCore.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/Platforms/">
+    <Project Path="Group03/UI/Platforms/Navigation/Navigation.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/Platforms/Navigation/" />
+  <Folder Name="/Group03/UI/Platforms/Navigation/Sample/">
+    <Project Path="Group03/UI/Platforms/Navigation/Sample/NavigationSample.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/Platforms/Sample/">
+    <Project Path="Group03/UI/Platforms/Sample/PlatformSample.csproj" />
+  </Folder>
+  <Folder Name="/Group03/UI/Validation/" />
+  <Folder Name="/Group03/UI/Validation/Library/">
+    <Project Path="Group03/UI/Validation/Library/UiValidation.csproj" />
+  </Folder>
+  <Folder Name="/Group04/">
+    <Project Path="Group04/Boundaries/Boundaries.csproj" />
+    <Project Path="Group04/Collections/Collections.csproj" />
+    <Project Path="Group04/Resources/Resources.csproj" />
+    <Project Path="Group04/Search/Search.csproj" />
+  </Folder>
+</Solution>

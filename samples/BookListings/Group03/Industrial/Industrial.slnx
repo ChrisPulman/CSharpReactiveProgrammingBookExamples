@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Industrial.Core.csproj" />
+  </Folder>
+  <Project Path="Industrial.csproj" />
+</Solution>

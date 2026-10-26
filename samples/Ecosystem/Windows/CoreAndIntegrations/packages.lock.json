@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows7.0": {
+      "CP.ReactiveUI.Primitives.Windows.Core": {
+        "type": "Direct",
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "FiWKQkawH3g+rMboDLfCg33NDfHZttMmW6rqEDu4gWePoy/cbmFTgpWsqLHB8e1PirNQ7mpTknPZ0Fkg76i19g==",
+        "dependencies": {
+          "ReactiveUI.Primitives": "9.0.0",
+          "log4net": "3.5.0"
+        }
+      },
+      "CP.ReactiveUI.Primitives.Windows.Integrations": {
+        "type": "Direct",
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "EZ+jqw/NsTxTkc3R0u6ADWoKsfj+DXnVQLYLUhuaR01CLCmKu8wgO2IxlzfazG2mjysq0qlGfo7ZArT42RwzpA==",
+        "dependencies": {
+          "CP.ReactiveUI.Primitives.Windows.Core": "1.0.0",
+          "ReactiveUI.Primitives": "9.0.0",
+          "log4net": "3.5.0"
+        }
+      },
+      "log4net": {
+        "type": "Transitive",
+        "resolved": "3.5.0",
+        "contentHash": "JJJ1L3/WJZA8OAyaz0ghG8+DNo2t9qn0nbV3HzIBVMheO62R1Zdz+mvyizpYsYDu/+k35tg324r2P/LCvAtfKw=="
+      },
+      "ReactiveUI.Disposables": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
+      },
+      "ReactiveUI.Primitives": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "WmfXpHHBun50DJwTHVDLcFyQIHN/WtaoYJ34GrByFW/CsWgOH0UyjC8h9nul551oRkIvbqBGy3xZiijNdchGRw==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "9.0.0",
+          "ReactiveUI.Primitives.Core": "9.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Core": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "9.0.0"
+        }
+      }
+    }
+  }
+}

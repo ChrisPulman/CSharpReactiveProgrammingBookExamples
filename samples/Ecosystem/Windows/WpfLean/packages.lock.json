@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0-windows10.0.19041": {
+      "AnimationRx.Wpf": {
+        "type": "Direct",
+        "requested": "[3.2.0, )",
+        "resolved": "3.2.0",
+        "contentHash": "Po3LrWYLUBCR8JdW5ERZQt41tDaF2BpsFrbo6CJ2qbZ7ehcMu3s2XwtR2TyyhFiG1JxSzdZHeEh++mpIhX0jhg==",
+        "dependencies": {
+          "ReactiveUI.Primitives": "9.0.0",
+          "ReactiveUI.Primitives.Wpf": "9.0.0"
+        }
+      },
+      "CP.ReactiveUI.Primitives.Windows": {
+        "type": "Direct",
+        "requested": "[1.0.0, )",
+        "resolved": "1.0.0",
+        "contentHash": "x3C68UIM6tm+O7zQ4R31xHQF6lvTRyAgDHXhGavdbAhtuAd58dNbkiKM7LjzFP2v2j5Os4wziJcJi3INMniGIQ==",
+        "dependencies": {
+          "CP.ReactiveUI.Primitives.Windows.Core": "1.0.0",
+          "ReactiveUI.Primitives": "9.0.0",
+          "System.Management": "10.0.12",
+          "log4net": "3.5.0"
+        }
+      },
+      "CP.ReactiveUI.Primitives.Windows.Core": {
+        "type": "Transitive",
+        "resolved": "1.0.0",
+        "contentHash": "FiWKQkawH3g+rMboDLfCg33NDfHZttMmW6rqEDu4gWePoy/cbmFTgpWsqLHB8e1PirNQ7mpTknPZ0Fkg76i19g==",
+        "dependencies": {
+          "ReactiveUI.Primitives": "9.0.0",
+          "log4net": "3.5.0"
+        }
+      },
+      "log4net": {
+        "type": "Transitive",
+        "resolved": "3.5.0",
+        "contentHash": "JJJ1L3/WJZA8OAyaz0ghG8+DNo2t9qn0nbV3HzIBVMheO62R1Zdz+mvyizpYsYDu/+k35tg324r2P/LCvAtfKw=="
+      },
+      "ReactiveUI.Disposables": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
+      },
+      "ReactiveUI.Primitives": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "WmfXpHHBun50DJwTHVDLcFyQIHN/WtaoYJ34GrByFW/CsWgOH0UyjC8h9nul551oRkIvbqBGy3xZiijNdchGRw==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "9.0.0",
+          "ReactiveUI.Primitives.Core": "9.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Core": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "9.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Wpf": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "qRV6W6/wPXpBEixda/74PVudN6tDbO1PH/zpsVrgRTcQzQ5T5u3Nbgau6TcO76pqKbMHRQnl55zlD/Mbzikvxg==",
+        "dependencies": {
+          "ReactiveUI.Primitives": "9.0.0"
+        }
+      },
+      "System.Management": {
+        "type": "Transitive",
+        "resolved": "10.0.12",
+        "contentHash": "ApUsYmsNG8aPiMxsO6ROGZnqJwSZY8zeMlAQcuQg+ilPFUcIyBUC0BL8qA6wmPLNVsvL4nyhUrhhxh6qn0cx0Q=="
+      }
+    }
+  }
+}

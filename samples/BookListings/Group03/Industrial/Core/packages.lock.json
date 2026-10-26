@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "IoT-Driver.S7PlcRx.Reactive": {
+        "type": "Direct",
+        "requested": "[2.0.0, )",
+        "resolved": "2.0.0",
+        "contentHash": "+TkVKt50zfADLMvqufvGOn3N2LY2lECDCidRbhogKdQiBITnT5pFjn3ycFmib/R4xl8nxpb0aZeZK9i92qZKIA==",
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.7.0",
+          "IoT-Driver.Core": "2.0.0",
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.12",
+          "ReactiveUI.Primitives.Async.Reactive": "9.0.0",
+          "ReactiveUI.Primitives.Reactive": "9.0.0"
+        }
+      },
+      "ReactiveList.Reactive": {
+        "type": "Direct",
+        "requested": "[5.5.0, )",
+        "resolved": "5.5.0",
+        "contentHash": "zMXIetKGpvl+XfGANJsWStMy6Wb3RNUFW5BWCbEqVzmaiAIF5fw8+hiRy6WFOeD4/1K/Ij8fjdTCO8GDkwY5mg==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Reactive": "9.0.0"
+        }
+      },
+      "BouncyCastle.Cryptography": {
+        "type": "Transitive",
+        "resolved": "2.7.0",
+        "contentHash": "U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw=="
+      },
+      "IoT-Driver.Core": {
+        "type": "Transitive",
+        "resolved": "2.0.0",
+        "contentHash": "/qQerTQcPHu0bSuRyKZy/XQCBbNH5lUn9nLJIoNYPr3yr7hD2pNBXP+5CNM9LBzacSh99oaniDvSUgbvG/qUpA==",
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "10.0.12",
+          "Microsoft.Data.Sqlite": "10.0.12",
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.13"
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces": {
+        "type": "Transitive",
+        "resolved": "10.0.12",
+        "contentHash": "vHPomsJPqUvf1ExdzCCSEUMQqloONPTBMGqNqBUdr4UgSTs9bCzH1oLkuS6WgUgIu+xqWngQbjelUBNlDuzLWQ=="
+      },
+      "Microsoft.Data.Sqlite": {
+        "type": "Transitive",
+        "resolved": "10.0.12",
+        "contentHash": "xUq9xUc653ue7ac2rMfCaf8UQN+U3zS8poWYlugycpvJllplMM0Mk7v/+MM0CTlu9zGvbGML4BPH8YWhrUOfGw==",
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "10.0.12",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.12",
+          "SQLitePCLRaw.core": "2.1.12"
+        }
+      },
+      "Microsoft.Data.Sqlite.Core": {
+        "type": "Transitive",
+        "resolved": "10.0.12",
+        "contentHash": "2aL9eL5HQr0V4b8V909SD+jQAx6qnTTl7sT/v3D8dIvmr2UGdpZIQxqm1pj2Js3e4EYTvpw0oMH7DjapJJuPPw==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.12"
+        }
+      },
+      "ReactiveUI.Disposables": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
+      },
+      "ReactiveUI.Primitives.Async.Core": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "6LHMZq/udrouYZ26KDphXPVCgL7bWvpIENh9coek6kj9MC1FWAHo8NkXGu3/crcvlOEi4YE875xfFpnozg1geg==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Core": "9.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Async.Reactive": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "bG7tXTZxzUCo0lLFg0pIB9+YOUxt5znpB00KTkLd4U8w2LnGC7HhdYLNZ0khg9filerXLDHPTL2EckJR7nNTuQ==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Async.Core": "9.0.0",
+          "ReactiveUI.Primitives.Reactive": "9.0.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Core": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "9.0.0"
+        }
+      },
+      "ReactiveUI.Primitives.Reactive": {
+        "type": "Transitive",
+        "resolved": "9.0.0",
+        "contentHash": "npVaR5VkmgyLGmgElVdZuLiQcI7iIe58QaR3qaqmhtPrdnKzlKhIHrLDGoSgt2NdGbGBY6IOJqZzhv51GIhDgg==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Core": "9.0.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.12",
+        "contentHash": "mAgscpQMLw5/nfA1Q5oJVAT29yROUo1ifZGbbTpx/lwZpSxMUGoYbKfmvdm8oXER+RzxqBmmQzeBEVKfeHv2nw==",
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.12",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.1.12"
+        }
+      },
+      "SQLitePCLRaw.core": {
+        "type": "Transitive",
+        "resolved": "2.1.12",
+        "contentHash": "ETpNw9DY3ckWLgRRAeCHj+GKOuPi61aeczkXhgHexUvqoZBAYg8RYESE2J7O1M7+o6QbdSEZwrw9bfqztUVWXg=="
+      },
+      "SQLitePCLRaw.lib.e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.13",
+        "contentHash": "D2UAuiGxFYBqeRXjjjGgvJ5UQifzn6wefmSqeKU7XcNGKLbJRP6X7kcPZ6opOBJGdCIlgbSxTvDpBbLvsN594A=="
+      },
+      "SQLitePCLRaw.provider.e_sqlite3": {
+        "type": "Transitive",
+        "resolved": "2.1.12",
+        "contentHash": "W3oH4XIfCzFrgUSDKHhN6N+dgzA5YHOR2VxX8GB6Qy7CyrJJgxPEG8NirgYWlPQC5P2jz2knSsexWu4tDUL33g==",
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.12"
+        }
+      },
+      "System.Reactive": {
+        "type": "Transitive",
+        "resolved": "7.0.0",
+        "contentHash": "VYaSP2Kt+45GFnr3q7c/b4awT48VvueOJV4jPjdUXi5MxC9mSUy+HkJYtm8rGZ6fC3tNHG9gBu/YwNAR/FYqhg=="
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+@page "/events"
+@implements IAsyncDisposable
+@inject DeviceEventStreamService EventService
+
+<h3>Async Device Event Stream</h3>
+<p>This page demonstrates an async-native event service using Signal.</p>
+
+<button @onclick="StartAsync">Start Simulation</button>
+
+<ul>
+    @foreach (var item in events)
+    {
+        <li>@item.Timestamp.ToLocalTime(): [@item.Severity] @item.DeviceId - @item.Message</li>
+    }
+</ul>
+
+@code {
+    private readonly List<DeviceEvent> events = new();
+    private IAsyncDisposable? subscription;
+    private bool disposed;
+
+    protected override async Task OnInitializedAsync()
+    {
+        subscription = await EventService.Events.SubscribeAsync(
+            async (evt, cancellationToken) =>
+            {
+                await InvokeAsync(() =>
+                {
+                    if (!disposed)
+                    {
+                        events.Insert(0, evt);
+                        if (events.Count > 20)
+                        {
+                            events.RemoveAt(events.Count - 1);
+                        }
+
+                        StateHasChanged();
+                    }
+                });
+            });
+    }
+
+    private Task StartAsync()
+    {
+        EventService.StartSimulation();
+        return Task.CompletedTask;
+    }
+
+    public async ValueTask DisposeAsync()
+    {
+        disposed = true;
+        if (subscription is not null)
+        {
+            await subscription.DisposeAsync();
+        }
+    }
+}

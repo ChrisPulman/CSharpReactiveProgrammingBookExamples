@@ -1,0 +1,142 @@
+[
+  {
+    "Package": "ReactiveUI.Wpf",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:26.6107636Z"
+  },
+  {
+    "Package": "ReactiveUI.Wpf.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:26.761036Z"
+  },
+  {
+    "Package": "ReactiveUI.Winforms",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:26.8980806Z"
+  },
+  {
+    "Package": "ReactiveUI.Winforms.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:27.0417722Z"
+  },
+  {
+    "Package": "ReactiveUI.Blazor",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:27.1710018Z"
+  },
+  {
+    "Package": "ReactiveUI.Blazor.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:27.3082514Z"
+  },
+  {
+    "Package": "ReactiveUI.Drawing",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:27.4742782Z"
+  },
+  {
+    "Package": "ReactiveUI.Drawing.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:27.9301634Z"
+  },
+  {
+    "Package": "ReactiveUI.Blend",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.0971936Z"
+  },
+  {
+    "Package": "ReactiveUI.Blend.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.2371851Z"
+  },
+  {
+    "Package": "ReactiveUI.WinUI",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.3720215Z"
+  },
+  {
+    "Package": "ReactiveUI.WinUI.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.7052213Z"
+  },
+  {
+    "Package": "ReactiveUI.Maui",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.8333854Z"
+  },
+  {
+    "Package": "ReactiveUI.Maui.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:28.9710201Z"
+  },
+  {
+    "Package": "ReactiveUI.AndroidX",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:29.2979581Z"
+  },
+  {
+    "Package": "ReactiveUI.AndroidX.Reactive",
+    "LatestStable": "26.0.1",
+    "VerifiedUtc": "2026-10-08T13:39:29.4383338Z"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:29.5693318Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Reactive",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:29.6987979Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Autofac",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:29.8244967Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Autofac.Reactive",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:29.9663075Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.DryIoc",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.1088167Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.DryIoc.Reactive",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.2485318Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.5782831Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection.Reactive",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.7121876Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Ninject",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.8530236Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  },
+  {
+    "Package": "ReactiveUI.Avalonia.Ninject.Reactive",
+    "LatestStable": "12.1.6",
+    "VerifiedUtc": "2026-10-08T13:39:30.9952898Z",
+    "Selection": "Most recently published listed stable release (not largest historical version)"
+  }
+]

@@ -1,0 +1,1 @@
+These seven files are unmodified MIT sources copied from ChrisPulman/IoT-DriverCore, repository snapshot de1468164292, src/MockS7Plc. LICENSE is copied from that repository. They provide the deterministic managed S7 protocol server used by Listing66_RealS7DriverPublishesSimulatorTemperature.

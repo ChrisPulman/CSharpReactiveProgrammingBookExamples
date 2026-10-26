@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Refit" Version="16.3.0" />
+    <PackageReference Include="Splat.Core" Version="21.0.0" />
+    <PackageReference Include="Akavache.SystemTextJson.Reactive" Version="13.0.0" />
+    <PackageReference Include="Akavache.Sqlite3.Reactive" Version="13.0.0" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,29 @@
+using Android.OS;
+using Android.Widget;
+using ReactiveUI.Reactive;
+using ReactiveUI.Reactive.AndroidX;
+using ReactiveUI.Reactive.Builder;
+namespace Book.Platforms;
+public sealed class CounterActivity : ReactiveAppCompatActivity<CounterViewModel>
+{
+    public TextView CountLabel { get; private set; } = null!;
+    public Button IncrementButton { get; private set; } = null!;
+    protected override void OnCreate(Bundle? savedInstanceState)
+    {
+        base.OnCreate(savedInstanceState);
+        RxAppBuilder.CreateReactiveUIBuilder().WithAndroidX().BuildApp();
+        CountLabel = new TextView(this);
+        IncrementButton = new Button(this) { Text = "Increment" };
+        var layout = new LinearLayout(this) { Orientation = Orientation.Vertical };
+        layout.AddView(CountLabel);
+        layout.AddView(IncrementButton);
+        SetContentView(layout);
+        ViewModel = new CounterViewModel();
+        this.WhenActivated(disposables =>
+        {
+            disposables.Add(this.OneWayBind(ViewModel, vm => vm.Count, v => v.CountLabel.Text, count => count.ToString()));
+            disposables.Add(this.BindCommand(ViewModel, vm => vm.Increment, v => v.IncrementButton));
+        });
+    }
+}
+

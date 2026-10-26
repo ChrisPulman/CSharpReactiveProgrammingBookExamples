@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Production/Streams.Core.csproj" />
+  <Project Path="Streams.csproj" />
+</Solution>

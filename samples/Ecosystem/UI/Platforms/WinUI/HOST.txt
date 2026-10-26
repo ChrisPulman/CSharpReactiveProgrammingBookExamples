@@ -1,0 +1,3 @@
+Package: ReactiveUI.WinUI 26.0.1
+Namespace: ReactiveUI.WinUI; builder: ReactiveUI.Builder
+This is a platform-host fragment, not a verified runnable project. Add it to a matching template and retain that template's manifests, assets and target frameworks.

@@ -1,0 +1,59 @@
+@page "/search"
+@implements IAsyncDisposable
+@inject SearchStateService StateService
+
+<h3>Async Search</h3>
+
+<input @bind="query" />
+<button @onclick="RunSearchAsync">Search</button>
+
+<p>Status: @state.Status</p>
+
+@if (state.IsLoading)
+{
+    <p>Loading...</p>
+}
+else
+{
+    <ul>
+        @foreach (var item in state.Results)
+        {
+            <li>@item</li>
+        }
+    </ul>
+}
+
+@code {
+    private string query = string.Empty;
+    private SearchState state = SearchState.Empty;
+    private IAsyncDisposable? subscription;
+    private bool disposed;
+
+    protected override async Task OnInitializedAsync()
+    {
+        subscription = await StateService.States.SubscribeAsync(
+            async (newState, cancellationToken) =>
+            {
+                await InvokeAsync(() =>
+                {
+                    if (!disposed)
+                    {
+                        state = newState;
+                        StateHasChanged();
+                    }
+                });
+            });
+    }
+
+    private Task RunSearchAsync() => StateService.SearchAsync(query).AsTask();
+
+    public async ValueTask DisposeAsync()
+    {
+        disposed = true;
+        if (subscription is not null)
+        {
+            await subscription.DisposeAsync();
+        }
+    }
+}
+

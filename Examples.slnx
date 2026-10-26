@@ -1,0 +1,461 @@
+<Solution>
+  <Folder Name="/samples/Ecosystem/Windows/WpfLean/">
+    <Project Path="samples/Ecosystem/Windows/WpfLean/WpfLean.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/WpfReactive/">
+    <Project Path="samples/Ecosystem/Windows/WpfReactive/WpfReactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/AvaloniaLean/">
+    <Project Path="samples/Ecosystem/Windows/AvaloniaLean/AvaloniaLean.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/AvaloniaReactive/">
+    <Project Path="samples/Ecosystem/Windows/AvaloniaReactive/AvaloniaReactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/CoreAndIntegrations/">
+    <Project Path="samples/Ecosystem/Windows/CoreAndIntegrations/CoreAndIntegrations.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/Windows.Tests/">
+    <Project Path="samples/Ecosystem/Windows/Windows.Tests/Windows.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/CombinedWpf/">
+    <Project Path="samples/Ecosystem/Windows/CombinedWpf/CombinedWpf.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Avalonia/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Avalonia/Probe.CP.Extensions.Hosting.Avalonia.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer/Probe.CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.MainUIThread/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.MainUIThread/Probe.CP.Extensions.Hosting.MainUIThread.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Maui/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Maui/Probe.CP.Extensions.Hosting.Maui.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Plugins.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Plugins.Reactive/Probe.CP.Extensions.Hosting.Plugins.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Plugins/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Plugins/Probe.CP.Extensions.Hosting.Plugins.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.PluginService.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.PluginService.Reactive/Probe.CP.Extensions.Hosting.PluginService.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.PluginService/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.PluginService/Probe.CP.Extensions.Hosting.PluginService.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia.Reactive/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia/Probe.CP.Extensions.Hosting.ReactiveUI.Avalonia.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Maui.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Maui.Reactive/Probe.CP.Extensions.Hosting.ReactiveUI.Maui.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Maui/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Maui/Probe.CP.Extensions.Hosting.ReactiveUI.Maui.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms.Reactive/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms/Probe.CP.Extensions.Hosting.ReactiveUI.WinForms.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI.Reactive/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI/Probe.CP.Extensions.Hosting.ReactiveUI.WinUI.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf.Reactive/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf/Probe.CP.Extensions.Hosting.ReactiveUI.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.SingleInstance/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.SingleInstance/Probe.CP.Extensions.Hosting.SingleInstance.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.WinForms/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.WinForms/Probe.CP.Extensions.Hosting.WinForms.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.WinUI/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.WinUI/Probe.CP.Extensions.Hosting.WinUI.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Wpf/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Wpf/Probe.CP.Extensions.Hosting.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Logging.Log4Net/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Logging.Log4Net/Probe.CP.Extensions.Logging.Log4Net.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.Reactive/Probe.CrissCross.Avalonia.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.UI.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.UI.Reactive/Probe.CrissCross.Avalonia.UI.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.UI/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia.UI/Probe.CrissCross.Avalonia.UI.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Avalonia/Probe.CrissCross.Avalonia.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.MAUI.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.MAUI.Reactive/Probe.CrissCross.MAUI.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.MAUI/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.MAUI/Probe.CrissCross.MAUI.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.Reactive/Probe.CrissCross.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WinForms.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WinForms.Reactive/Probe.CrissCross.WinForms.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WinForms/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WinForms/Probe.CrissCross.WinForms.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Plot.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Plot.Reactive/Probe.CrissCross.WPF.Plot.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Plot/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Plot/Probe.CrissCross.WPF.Plot.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.Reactive/Probe.CrissCross.WPF.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.UI.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.UI.Reactive/Probe.CrissCross.WPF.UI.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.UI/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.UI/Probe.CrissCross.WPF.UI.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.WebView2.Reactive/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.WebView2.Reactive/Probe.CrissCross.WPF.WebView2.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.WebView2/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF.WebView2/Probe.CrissCross.WPF.WebView2.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross.WPF/Probe.CrissCross.WPF.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross/">
+    <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross/Probe.CrissCross.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Hosting.Console/">
+    <Project Path="samples/Ecosystem/Hosting/Hosting.Console/Hosting.Console.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Hosting.Core/">
+    <Project Path="samples/Ecosystem/Hosting/Hosting.Core/Hosting.Core.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Hosting.Persistence/">
+    <Project Path="samples/Ecosystem/Hosting/Hosting.Persistence/Hosting.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Hosting.Tests/">
+    <Project Path="samples/Ecosystem/Hosting/Hosting.Tests/Hosting.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Generators/">
+    <Project Path="samples/Ecosystem/UI/Generators/Generators.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Generators/ReactiveSample/">
+    <Project Path="samples/Ecosystem/UI/Generators/ReactiveSample/ReactiveSample.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Generators.Tests/">
+    <Project Path="samples/Ecosystem/UI/Generators.Tests/Generators.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Lifecycle/">
+    <Project Path="samples/Ecosystem/UI/Lifecycle/Lifecycle.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Lifecycle.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Lifecycle.Reactive/Lifecycle.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Lifecycle.Reactive.Tests/">
+    <Project Path="samples/Ecosystem/UI/Lifecycle.Reactive.Tests/Lifecycle.Reactive.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Lifecycle.Tests/">
+    <Project Path="samples/Ecosystem/UI/Lifecycle.Tests/Lifecycle.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Autofac/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Autofac/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Autofac.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Autofac.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.DryIoc/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.DryIoc/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.DryIoc.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.DryIoc.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Ninject/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Ninject/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Ninject.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Ninject.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Blazor/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Blazor/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Blazor.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Blazor.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Blend/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Blend/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Blend.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Blend.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Drawing/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Drawing/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Drawing.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Drawing.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Winforms/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Winforms/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Winforms.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Winforms.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Wpf/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Wpf/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/Wpf.Reactive/">
+    <Project Path="samples/Ecosystem/UI/Platforms/Wpf.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Core/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Core/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/WinForms/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/WinForms/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/WinForms.Reactive/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/WinForms.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Wpf/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Wpf/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/WinForms/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/WinForms/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/WinForms.Reactive/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/WinForms.Reactive/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Wpf/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Wpf/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/Combined/">
+    <Project Path="samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Mqtt/Lean/">
+    <Project Path="samples/Ecosystem/Data/Mqtt/Lean/Mqtt.Lean.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Mqtt/Reactive/">
+    <Project Path="samples/Ecosystem/Data/Mqtt/Reactive/Mqtt.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Mqtt/ReactiveTests/">
+    <Project Path="samples/Ecosystem/Data/Mqtt/ReactiveTests/Mqtt.Reactive.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Mqtt/Tests/">
+    <Project Path="samples/Ecosystem/Data/Mqtt/Tests/Mqtt.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Collections.Tests/">
+    <Project Path="samples/Ecosystem/Data/Collections.Tests/Collections.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Collections/">
+    <Project Path="samples/Ecosystem/Data/Collections/Collections.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Integrated.Tests/">
+    <Project Path="samples/Ecosystem/Data/Integrated.Tests/Integrated.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Integrated/">
+    <Project Path="samples/Ecosystem/Data/Integrated/Integrated.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/IoT.Tests/">
+    <Project Path="samples/Ecosystem/Data/IoT.Tests/IoT.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Data/IoT/">
+    <Project Path="samples/Ecosystem/Data/IoT/IoT.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Services/Pipeline/Pipeline/">
+    <Project Path="samples/Ecosystem/Services/Pipeline/Pipeline/Pipeline.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Services/Pipeline/Pipeline.Tests/">
+    <Project Path="samples/Ecosystem/Services/Pipeline/Pipeline.Tests/Pipeline.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/Lessons/">
+    <Project Path="samples/Ecosystem/Primitives/Lessons/Lessons.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/CoreOnly/">
+    <Project Path="samples/Ecosystem/Primitives/CoreOnly/CoreOnly.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/AsyncCoreOnly/">
+    <Project Path="samples/Ecosystem/Primitives/AsyncCoreOnly/AsyncCoreOnly.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/ReactiveTrack/">
+    <Project Path="samples/Ecosystem/Primitives/ReactiveTrack/ReactiveTrack.csproj" />
+  </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/Tests/">
+    <Project Path="samples/Ecosystem/Primitives/Tests/Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/Cache/">
+    <Project Path="samples/BookListings/Group01/Cache/Cache.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/Core/">
+    <Project Path="samples/BookListings/Group01/Core/Core.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/GeneratedClient.Aot/">
+    <Project Path="samples/BookListings/Group01/GeneratedClient.Aot/GeneratedClient.Aot.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/Primitives/">
+    <Project Path="samples/BookListings/Group01/Primitives/Primitives.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/Views.Tests/">
+    <Project Path="samples/BookListings/Group01/Views.Tests/Views.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group01/Views/">
+    <Project Path="samples/BookListings/Group01/Views/Views.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/Industrial/">
+    <Project Path="samples/BookListings/Group02/Industrial/Industrial.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/Primitives/">
+    <Project Path="samples/BookListings/Group02/Primitives/Primitives.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/State/">
+    <Project Path="samples/BookListings/Group02/State/State.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/Industrial/S7/">
+    <Project Path="samples/BookListings/Group02/Industrial/S7/BookListing39.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/Primitives/Demo/">
+    <Project Path="samples/BookListings/Group02/Primitives/Demo/Primitives.Demo.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/Primitives/Tests/">
+    <Project Path="samples/BookListings/Group02/Primitives/Tests/Primitives.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/ReactiveUI.Listings.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/Blazor/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/Blazor/ReactiveUI.Blazor.Listings.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/Blazor/Tests/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/Blazor/Tests/ReactiveUI.Blazor.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/Tests/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/Tests/ReactiveUI.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/Wpf/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/Wpf/ReactiveUI.Wpf.Listings.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group02/ReactiveUI/Wpf/Tests/">
+    <Project Path="samples/BookListings/Group02/ReactiveUI/Wpf/Tests/ReactiveUI.Wpf.Listings.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/Industrial/">
+    <Project Path="samples/BookListings/Group03/Industrial/Industrial.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/Streams/">
+    <Project Path="samples/BookListings/Group03/Streams/Streams.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/Industrial/Core/">
+    <Project Path="samples/BookListings/Group03/Industrial/Core/Industrial.Core.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/Streams/Production/">
+    <Project Path="samples/BookListings/Group03/Streams/Production/Streams.Core.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Core/">
+    <Project Path="samples/BookListings/Group03/UI/Core/Core.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Platforms/">
+    <Project Path="samples/BookListings/Group03/UI/Platforms/Platforms.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Validation/">
+    <Project Path="samples/BookListings/Group03/UI/Validation/Validation.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Core/Library/">
+    <Project Path="samples/BookListings/Group03/UI/Core/Library/UiCore.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Platforms/Navigation/">
+    <Project Path="samples/BookListings/Group03/UI/Platforms/Navigation/Navigation.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Platforms/Navigation/Sample/">
+    <Project Path="samples/BookListings/Group03/UI/Platforms/Navigation/Sample/NavigationSample.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Platforms/Sample/">
+    <Project Path="samples/BookListings/Group03/UI/Platforms/Sample/PlatformSample.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/Validation/Library/">
+    <Project Path="samples/BookListings/Group03/UI/Validation/Library/UiValidation.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group04/Boundaries/">
+    <Project Path="samples/BookListings/Group04/Boundaries/Boundaries.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group04/Collections/">
+    <Project Path="samples/BookListings/Group04/Collections/Collections.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group04/Resources/">
+    <Project Path="samples/BookListings/Group04/Resources/Resources.csproj" />
+  </Folder>
+  <Folder Name="/samples/BookListings/Group04/Search/">
+    <Project Path="samples/BookListings/Group04/Search/Search.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Application.Tests/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Application.Tests/FactoryScope.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Application/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Application/FactoryScope.Application.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Blazor.Tests/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Blazor.Tests/FactoryScope.Blazor.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Blazor/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Blazor/FactoryScope.Blazor.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Dashboard.Wpf/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Dashboard.Wpf/FactoryScope.Dashboard.Wpf.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Domain/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Domain/FactoryScope.Domain.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Edge/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Edge/FactoryScope.Edge.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Infrastructure/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Infrastructure/FactoryScope.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/samples/FactoryScope/src/FactoryScope.Simulator/">
+    <Project Path="samples/FactoryScope/src/FactoryScope.Simulator/FactoryScope.Simulator.csproj" />
+  </Folder>
+</Solution>

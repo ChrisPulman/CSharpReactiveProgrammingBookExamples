@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Listings.cs;Core/**/*.cs" />
+    <ProjectReference Include="Core/Industrial.Core.csproj" />
+    <PackageReference Include="ReactiveList.Reactive" Version="5.5.0" />
+    <PackageReference Include="IoT-Driver.S7PlcRx.Reactive" Version="2.0.0" />
+    <PackageReference Include="MQTTnet.Rx.Client" Version="5.2.0" />
+    <PackageReference Include="MQTTnet.Server" Version="5.2.0.1603" />
+    <PackageReference Include="Microsoft.Reactive.Testing" Version="7.0.0" />
+    <PackageReference Include="TUnit" Version="1.72.10" />
+    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.2" />
+  </ItemGroup>
+</Project>
+

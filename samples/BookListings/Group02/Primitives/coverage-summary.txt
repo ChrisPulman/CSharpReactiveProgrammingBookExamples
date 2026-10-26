@@ -1,0 +1,4 @@
+Mtpunittestmcp get_project_coverage inspected Tests/bin/Debug/net10.0/TestResults/coverage.cobertura.xml.
+Project Primitives: line coverage 96.97% (96/99), branch coverage 96.15% (25/26).
+Nine TUnit behavior scenarios passed; zero skipped or failed.
+Uncovered paths: error callbacks and the explicit missing fresh-update invariant.

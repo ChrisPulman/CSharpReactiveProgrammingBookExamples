@@ -1,0 +1,122 @@
+<Solution>
+  <Folder Name="/Generators/">
+    <Project Path="Generators/Generators.csproj" />
+  </Folder>
+  <Folder Name="/Generators/ReactiveSample/">
+    <Project Path="Generators/ReactiveSample/ReactiveSample.csproj" />
+  </Folder>
+  <Folder Name="/Generators.Tests/">
+    <Project Path="Generators.Tests/Generators.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Lifecycle/">
+    <Project Path="Lifecycle/Lifecycle.csproj" />
+  </Folder>
+  <Folder Name="/Lifecycle.Reactive/">
+    <Project Path="Lifecycle.Reactive/Lifecycle.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/Lifecycle.Reactive.Tests/">
+    <Project Path="Lifecycle.Reactive.Tests/Lifecycle.Reactive.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Lifecycle.Tests/">
+    <Project Path="Lifecycle.Tests/Lifecycle.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia/">
+    <Project Path="Platforms/Avalonia/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Autofac/">
+    <Project Path="Platforms/Avalonia.Autofac/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Autofac.Reactive/">
+    <Project Path="Platforms/Avalonia.Autofac.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.DryIoc/">
+    <Project Path="Platforms/Avalonia.DryIoc/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.DryIoc.Reactive/">
+    <Project Path="Platforms/Avalonia.DryIoc.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection/">
+    <Project Path="Platforms/Avalonia.Microsoft.Extensions.DependencyInjection/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/">
+    <Project Path="Platforms/Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Ninject/">
+    <Project Path="Platforms/Avalonia.Ninject/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Ninject.Reactive/">
+    <Project Path="Platforms/Avalonia.Ninject.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Avalonia.Reactive/">
+    <Project Path="Platforms/Avalonia.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Blazor/">
+    <Project Path="Platforms/Blazor/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Blazor.Reactive/">
+    <Project Path="Platforms/Blazor.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Blend/">
+    <Project Path="Platforms/Blend/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Blend.Reactive/">
+    <Project Path="Platforms/Blend.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Drawing/">
+    <Project Path="Platforms/Drawing/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Drawing.Reactive/">
+    <Project Path="Platforms/Drawing.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Winforms/">
+    <Project Path="Platforms/Winforms/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Winforms.Reactive/">
+    <Project Path="Platforms/Winforms.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Wpf/">
+    <Project Path="Platforms/Wpf/Example.csproj" />
+  </Folder>
+  <Folder Name="/Platforms/Wpf.Reactive/">
+    <Project Path="Platforms/Wpf.Reactive/Example.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Avalonia/">
+    <Project Path="BindingRecipes/Avalonia/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Avalonia.Reactive/">
+    <Project Path="BindingRecipes/Avalonia.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Core/">
+    <Project Path="BindingRecipes/Core/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/WinForms/">
+    <Project Path="BindingRecipes/WinForms/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/WinForms.Reactive/">
+    <Project Path="BindingRecipes/WinForms.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Wpf/">
+    <Project Path="BindingRecipes/Wpf/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Wpf.Reactive/">
+    <Project Path="BindingRecipes/Wpf.Reactive/Standalone.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Avalonia/Combined/">
+    <Project Path="BindingRecipes/Avalonia/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Avalonia.Reactive/Combined/">
+    <Project Path="BindingRecipes/Avalonia.Reactive/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/WinForms/Combined/">
+    <Project Path="BindingRecipes/WinForms/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/WinForms.Reactive/Combined/">
+    <Project Path="BindingRecipes/WinForms.Reactive/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Wpf/Combined/">
+    <Project Path="BindingRecipes/Wpf/Combined/Combined.csproj" />
+  </Folder>
+  <Folder Name="/BindingRecipes/Wpf.Reactive/Combined/">
+    <Project Path="BindingRecipes/Wpf.Reactive/Combined/Combined.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+using ReactiveUI;
+using ReactiveUI.Binding;
+using Microsoft.Maui.Controls;
+namespace Book.BindingRecipes;
+public sealed class RegistrationModel : ReactiveObject
+{
+    private string _name = "Ada";
+    public string Name { get => _name; set => this.RaiseAndSetIfChanged(ref _name, value); }
+}
+public static class CombinedBindings
+{
+    public static IDisposable Connect(RegistrationModel model, Entry editor, Label preview) =>
+        new BindingLifetime(model.BindTwoWay(editor, x => x.Name, x => x.Text),
+            model.BindOneWay(preview, x => x.Name, x => x.Text));
+}

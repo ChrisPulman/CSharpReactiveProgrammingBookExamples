@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FactoryScope.Application.Tests/FactoryScope.Application.Tests.csproj" />
+    <Project Path="src/FactoryScope.Application/FactoryScope.Application.csproj" />
+    <Project Path="src/FactoryScope.Blazor.Tests/FactoryScope.Blazor.Tests.csproj" />
+    <Project Path="src/FactoryScope.Blazor/FactoryScope.Blazor.csproj" />
+    <Project Path="src/FactoryScope.Dashboard.Wpf/FactoryScope.Dashboard.Wpf.csproj" />
+    <Project Path="src/FactoryScope.Domain/FactoryScope.Domain.csproj" />
+    <Project Path="src/FactoryScope.Edge/FactoryScope.Edge.csproj" />
+    <Project Path="src/FactoryScope.Infrastructure/FactoryScope.Infrastructure.csproj" />
+    <Project Path="src/FactoryScope.Simulator/FactoryScope.Simulator.csproj" />
+  </Folder>
+</Solution>

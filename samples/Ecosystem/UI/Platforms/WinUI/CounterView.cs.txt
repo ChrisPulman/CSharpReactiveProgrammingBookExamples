@@ -1,0 +1,23 @@
+using ReactiveUI;
+using ReactiveUI.Builder;
+using Microsoft.UI.Xaml.Controls;
+namespace Book.Platforms;
+public sealed class CounterView : ReactiveUserControl<CounterViewModel>
+{
+    public TextBlock CountLabel { get; } = new();
+    public Button IncrementButton { get; } = new() { Content = "Increment" };
+    public CounterView()
+    {
+        var panel = new StackPanel();
+        panel.Children.Add(CountLabel);
+        panel.Children.Add(IncrementButton);
+        Content = panel;
+        ViewModel = new CounterViewModel();
+        this.WhenActivated(disposables =>
+        {
+            disposables.Add(this.OneWayBind(ViewModel, vm => vm.Count, v => v.CountLabel.Text, count => count.ToString()));
+            disposables.Add(this.BindCommand(ViewModel, vm => vm.Increment, v => v.IncrementButton));
+        });
+    }
+    public static void Configure() => RxAppBuilder.CreateReactiveUIBuilder().WithWinUI().BuildApp();
+}

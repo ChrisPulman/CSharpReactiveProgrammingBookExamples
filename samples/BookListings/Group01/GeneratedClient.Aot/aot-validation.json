@@ -1,0 +1,19 @@
+{
+  "project": "samples/BookListings/Group01/GeneratedClient.Aot/GeneratedClient.Aot.csproj",
+  "package": "Refit 16.3.0",
+  "managedBuildCommand": "dotnet build BookListings.slnx -c Release --no-restore -warnaserror -maxcpucount:1 -nodeReuse:false",
+  "managedBuildStatus": "passed",
+  "managedBuildWarnings": 0,
+  "managedBuildErrors": 0,
+  "managedRunCommand": "dotnet Group01/GeneratedClient.Aot/bin/Release/net10.0/GeneratedClient.Aot.dll",
+  "managedRunStatus": "passed",
+  "managedRunOutput": "Generated client: 42, Pump, North",
+  "nativePublishCommand": "dotnet publish GeneratedClient.Aot.csproj -r win-x64 -c Release --nologo -p:PublishAot=true",
+  "nativePublishStatus": "blocked-by-toolchain",
+  "nativePublishOutput": "GeneratedClient.Aot.dll compiled with no warnings. Microsoft.NETCore.Native.Windows.targets(142,5): error: Platform linker not found. Ensure Desktop Development for C++ workload in Visual Studio.",
+  "nativeRunStatus": "not-run",
+  "claim": "Generated route and JSON metadata are verified in managed execution. Native AOT execution remains unverified because the Windows native linker is unavailable.",
+  "apiNote": "Refit 16.3.0 supplies RestService.ForGenerated with DeviceJsonContext.Default directly; the generated route and JSON context are exercised in managed execution.",
+  "nativeAttemptPackage": "Refit 15.2.0 (earlier toolchain probe)",
+  "managedRunLog": "build/publication-20261001/book-listings-final-generated-client.log"
+}

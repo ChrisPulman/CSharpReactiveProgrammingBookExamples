@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../Collections/Collections.csproj" /><ProjectReference Include="../IoT/IoT.csproj" /><ProjectReference Include="../Mqtt/Lean/Mqtt.Lean.csproj" /></ItemGroup>
+</Project>

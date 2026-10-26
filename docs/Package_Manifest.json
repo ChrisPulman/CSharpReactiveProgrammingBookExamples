@@ -1,0 +1,4130 @@
+{
+  "as_of": "2026-10-08",
+  "repository_count": 17,
+  "packages": [
+    {
+      "package": "CP.ReactiveUI.Primitives.Windows",
+      "version": "1.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows/blob/0754f7975d1b5b49f1d810caec946d1d0d622a36/src/CP.ReactiveUI.Primitives.Windows/CP.ReactiveUI.Primitives.Windows.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows"
+      ],
+      "example": "samples/Ecosystem/Windows/WpfLean/AnimationLesson.cs"
+    },
+    {
+      "package": "CP.ReactiveUI.Primitives.Windows.Core",
+      "version": "1.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows/blob/0754f7975d1b5b49f1d810caec946d1d0d622a36/src/CP.ReactiveUI.Primitives.Windows.Core/CP.ReactiveUI.Primitives.Windows.Core.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows"
+      ],
+      "example": "samples/Ecosystem/Windows/CoreAndIntegrations/OperationLesson.cs"
+    },
+    {
+      "package": "CP.ReactiveUI.Primitives.Windows.Integrations",
+      "version": "1.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows/blob/0754f7975d1b5b49f1d810caec946d1d0d622a36/src/CP.ReactiveUI.Primitives.Windows.Integrations/CP.ReactiveUI.Primitives.Windows.Integrations.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows"
+      ],
+      "example": "samples/Ecosystem/Windows/CoreAndIntegrations/IntegrationLesson.cs"
+    },
+    {
+      "package": "CP.ReactiveUI.Primitives.Windows.Reactive",
+      "version": "1.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/CP.ReactiveUI.Primitives.Windows/blob/0754f7975d1b5b49f1d810caec946d1d0d622a36/src/CP.ReactiveUI.Primitives.Windows.Reactive/CP.ReactiveUI.Primitives.Windows.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows"
+      ],
+      "example": "samples/Ecosystem/Windows/WpfReactive/AnimationLesson.cs"
+    },
+    {
+      "package": "AnimationRx.Avalonia",
+      "version": "3.2.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/AnimationRx/blob/123d2752a07a0567a64a7041df96f07c00e19545/src/AnimationRx.Avalonia/AnimationRx.Avalonia.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Windows/AvaloniaLean/AnimationLesson.cs"
+    },
+    {
+      "package": "AnimationRx.Avalonia.Reactive",
+      "version": "3.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/AnimationRx/blob/123d2752a07a0567a64a7041df96f07c00e19545/src/AnimationRx.Avalonia.Reactive/AnimationRx.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Windows/AvaloniaReactive/AnimationLesson.cs"
+    },
+    {
+      "package": "AnimationRx.Wpf",
+      "version": "3.2.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/AnimationRx/blob/123d2752a07a0567a64a7041df96f07c00e19545/src/AnimationRx.Wpf/AnimationRx.Wpf.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Windows/WpfLean/AnimationLesson.cs"
+    },
+    {
+      "package": "AnimationRx.Wpf.Reactive",
+      "version": "3.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/AnimationRx/blob/123d2752a07a0567a64a7041df96f07c00e19545/src/AnimationRx.Wpf.Reactive/AnimationRx.Wpf.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Windows/WpfReactive/AnimationLesson.cs"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Avalonia",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Avalonia/Extensions.Hosting.Avalonia.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Avalonia.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Identity.EntityFrameworkCore/Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Identity.EntityFrameworkCore.SqlServer.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite/Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Identity.EntityFrameworkCore.Sqlite.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.MainUIThread",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.MainUIThread/Extensions.Hosting.MainUIThread.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.MainUIThread.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Maui",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Maui/Extensions.Hosting.Maui.csproj",
+      "frameworks": [
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Maui.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Plugins",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Plugins/Extensions.Hosting.Plugins.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Plugins.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Plugins.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Plugins.Reactive/Extensions.Hosting.Plugins.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Plugins.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.PluginService",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.PluginService/Extensions.Hosting.PluginService.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.PluginService.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.PluginService.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.PluginService.Reactive/Extensions.Hosting.PluginService.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.PluginService.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Avalonia",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Avalonia/Extensions.Hosting.ReactiveUI.Avalonia.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Avalonia.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Avalonia.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Avalonia.Reactive/Extensions.Hosting.ReactiveUI.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Avalonia.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Maui",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Maui/Extensions.Hosting.ReactiveUI.Maui.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Maui.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Maui.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Maui.Reactive/Extensions.Hosting.ReactiveUI.Maui.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Maui.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.WinForms",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.WinForms/Extensions.Hosting.ReactiveUI.WinForms.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.WinForms.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.WinForms.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.WinForms.Reactive/Extensions.Hosting.ReactiveUI.WinForms.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.WinForms.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.WinUI",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.WinUI/Extensions.Hosting.ReactiveUI.WinUI.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.WinUI.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.WinUI.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.WinUI.Reactive/Extensions.Hosting.ReactiveUI.WinUI.Reactive.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.WinUI.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Wpf",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Wpf/Extensions.Hosting.ReactiveUI.Wpf.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Wpf.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.ReactiveUI.Wpf.Reactive",
+      "version": "6.1.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.ReactiveUI.Wpf.Reactive/Extensions.Hosting.ReactiveUI.Wpf.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.ReactiveUI.Wpf.Reactive.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.SingleInstance",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.SingleInstance/Extensions.Hosting.SingleInstance.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.SingleInstance.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.WinForms",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.WinForms/Extensions.Hosting.WinForms.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.WinForms.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.WinUI",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.WinUI/Extensions.Hosting.WinUI.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.WinUI.md"
+    },
+    {
+      "package": "CP.Extensions.Hosting.Wpf",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Hosting.Wpf/Extensions.Hosting.Wpf.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Hosting.Wpf.md"
+    },
+    {
+      "package": "CP.Extensions.Logging.Log4Net",
+      "version": "6.1.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/Extensions.Logging.Log4Net/Extensions.Logging.Log4Net.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CP.Extensions.Logging.Log4Net.md"
+    },
+    {
+      "package": "Extensions.Hosting.PluginLoading.Fixture",
+      "version": null,
+      "track": "Primitives",
+      "source_only": true,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/tests/Extensions.Hosting.PluginLoading.Fixture/Extensions.Hosting.PluginLoading.Fixture.csproj",
+      "frameworks": [
+        "net462",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/Extensions.Hosting.PluginLoading.Fixture.md"
+    },
+    {
+      "package": "Extensions.Hosting.PluginLoading.Reactive.Fixture",
+      "version": null,
+      "track": "System.Reactive",
+      "source_only": true,
+      "upstream_project": "https://github.com/reactivemarbles/Extensions.Hosting/blob/239f85519e3d1b21ef5f7eb26b3e61c07caf84e4/src/tests/Extensions.Hosting.PluginLoading.Reactive.Fixture/Extensions.Hosting.PluginLoading.Reactive.Fixture.csproj",
+      "frameworks": [
+        "net462",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/Extensions.Hosting.PluginLoading.Reactive.Fixture.md"
+    },
+    {
+      "package": "CrissCross",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross/CrissCross.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.md"
+    },
+    {
+      "package": "CrissCross.Avalonia",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Avalonia/CrissCross.Avalonia.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        ""
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Avalonia.md"
+    },
+    {
+      "package": "CrissCross.Avalonia.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Avalonia.Reactive/CrissCross.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Avalonia.Reactive.md"
+    },
+    {
+      "package": "CrissCross.Avalonia.UI",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Avalonia.UI/CrissCross.Avalonia.UI.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        ""
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Avalonia.UI.md"
+    },
+    {
+      "package": "CrissCross.Avalonia.UI.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Avalonia.UI.Reactive/CrissCross.Avalonia.UI.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Avalonia.UI.Reactive.md"
+    },
+    {
+      "package": "CrissCross.MAUI",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.MAUI/CrissCross.MAUI.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net10.0-android",
+        "net11.0",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "net11.0-android",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.MAUI.md"
+    },
+    {
+      "package": "CrissCross.MAUI.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.MAUI.Reactive/CrissCross.MAUI.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net10.0-android",
+        "net10.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.MAUI.Reactive.md"
+    },
+    {
+      "package": "CrissCross.Maui.UI",
+      "version": null,
+      "track": "Primitives",
+      "source_only": true,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Maui.UI/CrissCross.Maui.UI.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net10.0-android",
+        "net11.0",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "net11.0-android",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Maui.UI.md"
+    },
+    {
+      "package": "CrissCross.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.Reactive/CrissCross.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.Reactive.md"
+    },
+    {
+      "package": "CrissCross.WinForms",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WinForms/CrissCross.WinForms.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WinForms.md"
+    },
+    {
+      "package": "CrissCross.WinForms.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WinForms.Reactive/CrissCross.WinForms.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WinForms.Reactive.md"
+    },
+    {
+      "package": "CrissCross.WPF",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF/CrissCross.WPF.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.md"
+    },
+    {
+      "package": "CrissCross.WPF.Plot",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.Plot/CrissCross.WPF.Plot.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.Plot.md"
+    },
+    {
+      "package": "CrissCross.WPF.Plot.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.Plot.Reactive/CrissCross.WPF.Plot.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.Plot.Reactive.md"
+    },
+    {
+      "package": "CrissCross.WPF.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.Reactive/CrissCross.WPF.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.Reactive.md"
+    },
+    {
+      "package": "CrissCross.WPF.UI",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.UI/CrissCross.WPF.UI.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.UI.md"
+    },
+    {
+      "package": "CrissCross.WPF.UI.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.UI.Reactive/CrissCross.WPF.UI.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.UI.Reactive.md"
+    },
+    {
+      "package": "CrissCross.WPF.WebView2",
+      "version": "5.0.1",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.WebView2/CrissCross.WPF.WebView2.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.WebView2.md"
+    },
+    {
+      "package": "CrissCross.WPF.WebView2.Reactive",
+      "version": "5.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.WebView2.Reactive/CrissCross.WPF.WebView2.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/CrissCross.WPF.WebView2.Reactive.md"
+    },
+    {
+      "package": "AICS.Windows.Controls.ColorPicker",
+      "version": null,
+      "track": "Primitives",
+      "source_only": true,
+      "upstream_project": "https://github.com/reactivemarbles/CrissCross/blob/0c62401ae8d72a1d450d7f4b7e456fe7b17837cd/src/CrissCross.WPF.UI/Controls/ColorSelector/AICS.Windows.Controls.ColorPicker.csproj",
+      "frameworks": [
+        "net48",
+        "net6.0-windows10.0.17763",
+        "net7.0-windows10.0.17763"
+      ],
+      "example": "samples/Ecosystem/Hosting/Variants/AICS.Windows.Controls.ColorPicker.md"
+    },
+    {
+      "package": "ReactiveUI",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI/ReactiveUI.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net11.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle/Registration.cs"
+    },
+    {
+      "package": "ReactiveUI.AndroidX",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.AndroidX/ReactiveUI.AndroidX.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net11.0-android37.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/AndroidX/CounterActivity.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.AndroidX.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.AndroidX.Reactive/ReactiveUI.AndroidX.Reactive.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net11.0-android37.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/AndroidX.Reactive/CounterActivity.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.Blazor",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Blazor/ReactiveUI.Blazor.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Blazor/Counter.razor"
+    },
+    {
+      "package": "ReactiveUI.Blazor.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Blazor.Reactive/ReactiveUI.Blazor.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Blazor.Reactive/Counter.razor"
+    },
+    {
+      "package": "ReactiveUI.Blend",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Blend/ReactiveUI.Blend.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Blend/ShowCountAction.cs"
+    },
+    {
+      "package": "ReactiveUI.Blend.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Blend.Reactive/ReactiveUI.Blend.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Blend.Reactive/ShowCountAction.cs"
+    },
+    {
+      "package": "ReactiveUI.Core",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Core/ReactiveUI.Core.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle/Registration.cs"
+    },
+    {
+      "package": "ReactiveUI.Drawing",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Drawing/ReactiveUI.Drawing.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-windows10.0.19041",
+        "net11.0",
+        "net11.0-windows10.0.19041",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net8.0-windows10.0.19041",
+        "net9.0",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Drawing/DrawingPreview.cs"
+    },
+    {
+      "package": "ReactiveUI.Drawing.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Drawing.Reactive/ReactiveUI.Drawing.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-windows10.0.19041",
+        "net11.0",
+        "net11.0-windows10.0.19041",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net8.0-windows10.0.19041",
+        "net9.0",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Drawing.Reactive/DrawingPreview.cs"
+    },
+    {
+      "package": "ReactiveUI.Maui",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Maui/ReactiveUI.Maui.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Maui/CounterPage.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.Maui.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Maui.Reactive/ReactiveUI.Maui.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Maui.Reactive/CounterPage.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Reactive/ReactiveUI.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net11.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle.Reactive/Registration.cs"
+    },
+    {
+      "package": "ReactiveUI.Testing",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Testing/ReactiveUI.Testing.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle.Tests/RegistrationTests.cs"
+    },
+    {
+      "package": "ReactiveUI.Testing.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Testing.Reactive/ReactiveUI.Testing.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle.Reactive.Tests/RegistrationTests.cs"
+    },
+    {
+      "package": "ReactiveUI.WinForms",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Winforms/ReactiveUI.Winforms.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WinForms/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.WinForms.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Winforms.Reactive/ReactiveUI.Winforms.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WinForms.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.WinUI",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.WinUI/ReactiveUI.WinUI.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WinUI/CounterView.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.WinUI.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.WinUI.Reactive/ReactiveUI.WinUI.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041",
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WinUI.Reactive/CounterView.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.WPF",
+      "version": "26.0.1",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Wpf/ReactiveUI.Wpf.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WPF/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.WPF.Reactive",
+      "version": "26.0.1",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI/blob/26.0.1/src/ReactiveUI.Wpf.Reactive/ReactiveUI.Wpf.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/WPF.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia",
+      "version": "12.1.6",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia/ReactiveUI.Avalonia.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Autofac",
+      "version": "12.1.6",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Autofac/ReactiveUI.Avalonia.Autofac.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Autofac/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Autofac.Reactive",
+      "version": "12.1.6",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Autofac.Reactive/ReactiveUI.Avalonia.Autofac.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Autofac.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.DryIoc",
+      "version": "12.1.6",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.DryIoc/ReactiveUI.Avalonia.DryIoc.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.DryIoc/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.DryIoc.Reactive",
+      "version": "12.1.6",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.DryIoc.Reactive/ReactiveUI.Avalonia.DryIoc.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.DryIoc.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection",
+      "version": "12.1.6",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection/ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection.Reactive",
+      "version": "12.1.6",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/ReactiveUI.Avalonia.Microsoft.Extensions.DependencyInjection.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Microsoft.Extensions.DependencyInjection.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Ninject",
+      "version": "12.1.6",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Ninject/ReactiveUI.Avalonia.Ninject.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Ninject/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Ninject.Reactive",
+      "version": "12.1.6",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Ninject.Reactive/ReactiveUI.Avalonia.Ninject.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Ninject.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Avalonia.Reactive",
+      "version": "12.1.6",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Avalonia/blob/v12.1.6/src/ReactiveUI.Avalonia.Reactive/ReactiveUI.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Platforms/Avalonia.Reactive/CounterView.cs"
+    },
+    {
+      "package": "ReactiveUI.Validation",
+      "version": "8.1.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Validation/blob/v8.1.0/src/ReactiveUI.Validation/ReactiveUI.Validation.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net11.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net8.0-windows10.0.19041",
+        "net9.0",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle/Registration.cs"
+    },
+    {
+      "package": "ReactiveUI.Validation.AndroidX",
+      "version": "8.1.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Validation/blob/v8.1.0/src/ReactiveUI.Validation.AndroidX/ReactiveUI.Validation.AndroidX.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net11.0-android37.0"
+      ],
+      "example": "samples/Ecosystem/UI/Validation.AndroidX/RegistrationActivity.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.Validation.AndroidX.Reactive",
+      "version": "8.1.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Validation/blob/v8.1.0/src/ReactiveUI.Validation.AndroidX.Reactive/ReactiveUI.Validation.AndroidX.Reactive.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net11.0-android37.0"
+      ],
+      "example": "samples/Ecosystem/UI/Validation.AndroidX.Reactive/RegistrationActivity.cs.txt"
+    },
+    {
+      "package": "ReactiveUI.Validation.Reactive",
+      "version": "8.1.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Validation/blob/v8.1.0/src/ReactiveUI.Validation.Reactive/ReactiveUI.Validation.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net11.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net8.0-windows10.0.19041",
+        "net9.0",
+        "net9.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/UI/Lifecycle.Reactive/Registration.cs"
+    },
+    {
+      "package": "ReactiveUI.SourceGenerators",
+      "version": "4.2.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.SourceGenerators/blob/c8a8c38dd7192073540e187b8e8abc8d53e16b1a/src/ReactiveUI.SourceGenerators/ReactiveUI.SourceGenerators.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.SourceGenerators.Analyzers.CodeFixes",
+      "version": "4.2.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.SourceGenerators/blob/c8a8c38dd7192073540e187b8e8abc8d53e16b1a/src/ReactiveUI.SourceGenerators.Analyzers.CodeFixes/ReactiveUI.SourceGenerators.Analyzers.CodeFixes.csproj",
+      "frameworks": [
+        "netstandard2.0 (compiler tooling only)"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding/ReactiveUI.Binding.csproj",
+      "frameworks": [
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Analyzer",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Analyzer/ReactiveUI.Binding.Analyzer.csproj",
+      "frameworks": [
+        "netstandard2.0 (compiler tooling only)"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Avalonia",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Avalonia/ReactiveUI.Binding.Avalonia.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Avalonia.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Avalonia.Reactive/ReactiveUI.Binding.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Maui",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Maui/ReactiveUI.Binding.Maui.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net10.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Maui.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Maui.Reactive/ReactiveUI.Binding.Maui.Reactive.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0-windows10.0.19041",
+        "net10.0",
+        "net11.0-android37.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0-windows10.0.19041",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Reactive/ReactiveUI.Binding.Reactive.csproj",
+      "frameworks": [
+        "net10.0-ios26.0",
+        "net10.0-maccatalyst26.0",
+        "net10.0-macos26.0",
+        "net10.0-tvos26.0",
+        "net10.0",
+        "net11.0-ios26.5",
+        "net11.0-maccatalyst26.5",
+        "net11.0-macos26.5",
+        "net11.0-tvos26.5",
+        "net11.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators/ReactiveSample"
+    },
+    {
+      "package": "ReactiveUI.Binding.SourceGenerators",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.SourceGenerators/ReactiveUI.Binding.SourceGenerators.csproj",
+      "frameworks": [
+        "netstandard2.0 (compiler tooling only)"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Uno",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Uno/ReactiveUI.Binding.Uno.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net10.0-browserwasm1.0",
+        "net10.0-desktop1.0",
+        "net10.0-ios26.0",
+        "net10.0-windows10.0.19041",
+        "net10.0",
+        "net11.0-android37.0",
+        "net11.0-browserwasm1.0",
+        "net11.0-desktop1.0",
+        "net11.0-ios26.5",
+        "net11.0-windows10.0.19041",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Uno.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Uno.Reactive/ReactiveUI.Binding.Uno.Reactive.csproj",
+      "frameworks": [
+        "net10.0-android36.0",
+        "net10.0-browserwasm1.0",
+        "net10.0-desktop1.0",
+        "net10.0-ios26.0",
+        "net10.0-windows10.0.19041",
+        "net10.0",
+        "net11.0-android37.0",
+        "net11.0-browserwasm1.0",
+        "net11.0-desktop1.0",
+        "net11.0-ios26.5",
+        "net11.0-windows10.0.19041",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.WinForms",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.WinForms/ReactiveUI.Binding.WinForms.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.WinForms.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.WinForms.Reactive/ReactiveUI.Binding.WinForms.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Wpf",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Wpf/ReactiveUI.Binding.Wpf.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "ReactiveUI.Binding.Wpf.Reactive",
+      "version": "9.1.0",
+      "track": "released",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/ReactiveUI.Binding.SourceGenerators/blob/05c45cec845835d670960fac733bb302bc1c1071/src/ReactiveUI.Binding.Wpf.Reactive/ReactiveUI.Binding.Wpf.Reactive.csproj",
+      "frameworks": [
+        "net10.0-windows10.0.19041",
+        "net10.0-windows7.0",
+        "net11.0-windows10.0.19041",
+        "net11.0-windows7.0",
+        "net462",
+        "net47",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041",
+        "net8.0-windows7.0",
+        "net9.0-windows10.0.19041",
+        "net9.0-windows7.0"
+      ],
+      "example": "samples/Ecosystem/UI/Generators"
+    },
+    {
+      "package": "DynamicData",
+      "version": "9.4.33",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactivemarbles/DynamicData/blob/cc8b91ea362097cd26339c3727da77e533e7802c/src/DynamicData/DynamicData.csproj",
+      "frameworks": [
+        "netstandard2.0",
+        "net462",
+        "net6.0",
+        "net7.0",
+        "net8.0",
+        "net9.0",
+        "net10.0"
+      ],
+      "example": "samples/Ecosystem/Data/Collections/CollectionLessons.cs"
+    },
+    {
+      "package": "ReactiveList",
+      "version": "5.5.0",
+      "track": "lean BCL IObservable",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/ReactiveList/blob/c5e809a28c77f84ba0c240b443e8113b24bb3779/src/ReactiveList/ReactiveList.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/Collections/CollectionLessons.cs"
+    },
+    {
+      "package": "ReactiveList.Reactive",
+      "version": "5.5.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/ReactiveList/blob/c5e809a28c77f84ba0c240b443e8113b24bb3779/src/ReactiveList.Reactive/ReactiveList.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/Collections/CollectionLessons.cs"
+    },
+    {
+      "package": "IoT-Driver.Core",
+      "version": "2.0.0",
+      "track": "shared",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/CP.IoT.Core/CP.IoT.Core.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT"
+    },
+    {
+      "package": "IoT-Driver.ABPlcRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ABPlcRx/ABPlcRx.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ABPlcRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ABPlcRx.Reactive/ABPlcRx.Reactive.csproj",
+      "frameworks": [
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ABPlcRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ABPlcRx.Generators/ABPlcRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ABPlcRx.NativeImport",
+      "version": "2.0.0",
+      "track": "shared",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ABPlcRx.NativeImport/ABPlcRx.NativeImport.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.MitsubishiRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/MitsubishiRx/MitsubishiRx.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.MitsubishiRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/MitsubishiRx.Reactive/MitsubishiRx.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.MitsubishiRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/MitsubishiRx.Generators/MitsubishiRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ModbusRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ModbusRx/ModbusRx.csproj",
+      "frameworks": [
+        "net48",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ModbusRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ModbusRx.Reactive/ModbusRx.Reactive.csproj",
+      "frameworks": [
+        "net48",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.ModbusRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/ModbusRx.Generators/ModbusRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.OmronPlcRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/OmronPlcRx/OmronPlcRx.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.OmronPlcRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/OmronPlcRx.Reactive/OmronPlcRx.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.OmronPlcRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/OmronPlcRx.Generators/OmronPlcRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.S7PlcRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/S7PlcRx/S7PlcRx.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.S7PlcRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/S7PlcRx.Reactive/S7PlcRx.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.S7PlcRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/S7PlcRx.Generators/S7PlcRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.SerialPortRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/SerialPortRx/SerialPortRx.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.SerialPortRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/SerialPortRx.Reactive/SerialPortRx.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.SerialPortRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/SerialPortRx.Generators/SerialPortRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.TwinCATRx",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/TwinCATRx/TwinCATRx.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.TwinCATRx.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/TwinCATRx.Reactive/TwinCATRx.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.TwinCATRx.Core",
+      "version": "2.0.0",
+      "track": "Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/TwinCATRx.Core/TwinCATRx.Core.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.TwinCATRx.Core.Reactive",
+      "version": "2.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/TwinCATRx.Core.Reactive/TwinCATRx.Core.Reactive.csproj",
+      "frameworks": [
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "IoT-Driver.TwinCATRx.Generators",
+      "version": "2.0.0",
+      "track": "generator",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/IoT-DriverCore/blob/6cbeccb68a2d23db589fa9dc9a8a3aa61e2c301f/src/TwinCATRx.Generators/TwinCATRx.Generators.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Data/IoT/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.ABPlc",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.ABPlc/MQTTnet.Rx.ABPlc.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.ABPlc.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.ABPlc.Reactive/MQTTnet.Rx.ABPlc.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.AspNetCore",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.AspNetCore/MQTTnet.Rx.AspNetCore.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.AspNetCore.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.AspNetCore.Reactive/MQTTnet.Rx.AspNetCore.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Client",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Client/MQTTnet.Rx.Client.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Client.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Client.Reactive/MQTTnet.Rx.Client.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Extensions.Rpc",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Extensions.Rpc/MQTTnet.Rx.Extensions.Rpc.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Extensions.Rpc.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Extensions.Rpc.Reactive/MQTTnet.Rx.Extensions.Rpc.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Extensions.TopicTemplate",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Extensions.TopicTemplate/MQTTnet.Rx.Extensions.TopicTemplate.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Extensions.TopicTemplate.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Extensions.TopicTemplate.Reactive/MQTTnet.Rx.Extensions.TopicTemplate.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Mitsubishi",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Mitsubishi/MQTTnet.Rx.Mitsubishi.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Mitsubishi.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Mitsubishi.Reactive/MQTTnet.Rx.Mitsubishi.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Modbus",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Modbus/MQTTnet.Rx.Modbus.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Modbus.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Modbus.Reactive/MQTTnet.Rx.Modbus.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.OmronPlc",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.OmronPlc/MQTTnet.Rx.OmronPlc.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.OmronPlc.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.OmronPlc.Reactive/MQTTnet.Rx.OmronPlc.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.S7Plc",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.S7Plc/MQTTnet.Rx.S7Plc.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.S7Plc.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.S7Plc.Reactive/MQTTnet.Rx.S7Plc.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.SerialPort",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.SerialPort/MQTTnet.Rx.SerialPort.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.SerialPort.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.SerialPort.Reactive/MQTTnet.Rx.SerialPort.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Server",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Server/MQTTnet.Rx.Server.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.Server.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.Server.Reactive/MQTTnet.Rx.Server.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.Rx.TwinCAT",
+      "version": "5.2.0",
+      "track": "ReactiveUI.Primitives",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.TwinCAT/MQTTnet.Rx.TwinCAT.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "MQTTnet.TwinCATRx.Reactive",
+      "version": "5.2.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/ChrisPulman/MQTTnet.Rx/blob/0f3886811d421decf22858c894ffbbf438517167/src/MQTTnet.Rx.TwinCAT.Reactive/MQTTnet.Rx.TwinCAT.Reactive.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041",
+        "net9.0-windows10.0.19041",
+        "net10.0-windows10.0.19041",
+        "net11.0-windows10.0.19041"
+      ],
+      "example": "samples/Ecosystem/Data/Mqtt/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 28
+    },
+    {
+      "package": "Splat",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat/Splat.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat"
+    },
+    {
+      "package": "Splat.ApplicationInsights",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.ApplicationInsights/Splat.ApplicationInsights.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-applicationinsights"
+    },
+    {
+      "package": "Splat.ApplicationInsightsV3",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.ApplicationInsightsV3/Splat.ApplicationInsightsV3.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-applicationinsightsv3"
+    },
+    {
+      "package": "Splat.Autofac",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Autofac/Splat.Autofac.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-autofac"
+    },
+    {
+      "package": "Splat.Builder",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Builder/Splat.Builder.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-builder"
+    },
+    {
+      "package": "Splat.Core",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Core/Splat.Core.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-core"
+    },
+    {
+      "package": "Splat.Drawing",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Drawing/Splat.Drawing.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481",
+        "net10.0-android36.0",
+        "net11.0-android37.0",
+        "net8.0-windows10.0.17763.0",
+        "net9.0-windows10.0.17763.0",
+        "net10.0-windows10.0.17763.0",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net10.0-tvos",
+        "net11.0-ios",
+        "net11.0-macos",
+        "net11.0-maccatalyst",
+        "net11.0-tvos"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-drawing"
+    },
+    {
+      "package": "Splat.DryIoc",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.DryIoc/Splat.DryIoc.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-dryioc"
+    },
+    {
+      "package": "Splat.Exceptionless",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Exceptionless/Splat.Exceptionless.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-exceptionless"
+    },
+    {
+      "package": "Splat.Log4Net",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Log4Net/Splat.Log4Net.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-log4net"
+    },
+    {
+      "package": "Splat.Logging",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Logging/Splat.Logging.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-logging"
+    },
+    {
+      "package": "Splat.Microsoft.Extensions.DependencyInjection",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Microsoft.Extensions.DependencyInjection/Splat.Microsoft.Extensions.DependencyInjection.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-microsoft-extensions-dependencyinjection"
+    },
+    {
+      "package": "Splat.Microsoft.Extensions.Logging",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Microsoft.Extensions.Logging/Splat.Microsoft.Extensions.Logging.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-microsoft-extensions-logging"
+    },
+    {
+      "package": "Splat.Ninject",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Ninject/Splat.Ninject.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-ninject"
+    },
+    {
+      "package": "Splat.NLog",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.NLog/Splat.NLog.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-nlog"
+    },
+    {
+      "package": "Splat.Prism",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Prism/Splat.Prism.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-prism"
+    },
+    {
+      "package": "Splat.Raygun",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Raygun/Splat.Raygun.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-raygun"
+    },
+    {
+      "package": "Splat.Serilog",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.Serilog/Splat.Serilog.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-serilog"
+    },
+    {
+      "package": "Splat.SimpleInjector",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.SimpleInjector/Splat.SimpleInjector.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-simpleinjector"
+    },
+    {
+      "package": "Splat.SkiaSharp",
+      "version": "21.0.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/Splat.SkiaSharp/Splat.SkiaSharp.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-skiasharp"
+    },
+    {
+      "package": "Splat.Common.Test",
+      "version": "21.0.0",
+      "track": "test-support",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/splat/blob/8cfe76a7b7023f4c1be72113a20cff2b7d77ee96/src/tests/Splat.Common.Test/Splat.Common.Test.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Splat.md#splat-common-test"
+    },
+    {
+      "package": "Akavache",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Core/Akavache.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache"
+    },
+    {
+      "package": "Akavache.Drawing",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Drawing/Akavache.Drawing.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-drawing"
+    },
+    {
+      "package": "Akavache.Drawing.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Drawing.Reactive/Akavache.Drawing.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-drawing-reactive"
+    },
+    {
+      "package": "Akavache.EncryptedSqlite3",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.EncryptedSqlite3/Akavache.EncryptedSqlite3.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-encryptedsqlite3"
+    },
+    {
+      "package": "Akavache.EncryptedSqlite3.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.EncryptedSqlite3.Reactive/Akavache.EncryptedSqlite3.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-encryptedsqlite3-reactive"
+    },
+    {
+      "package": "Akavache.HttpDownloader",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.HttpDownloader/Akavache.HttpDownloader.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-httpdownloader"
+    },
+    {
+      "package": "Akavache.HttpDownloader.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.HttpDownloader.Reactive/Akavache.HttpDownloader.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-httpdownloader-reactive"
+    },
+    {
+      "package": "Akavache.NewtonsoftJson",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.NewtonsoftJson/Akavache.NewtonsoftJson.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-newtonsoftjson"
+    },
+    {
+      "package": "Akavache.NewtonsoftJson.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.NewtonsoftJson.Reactive/Akavache.NewtonsoftJson.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-newtonsoftjson-reactive"
+    },
+    {
+      "package": "Akavache.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Reactive/Akavache.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-reactive"
+    },
+    {
+      "package": "Akavache.Settings",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Settings/Akavache.Settings.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-settings"
+    },
+    {
+      "package": "Akavache.Settings.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Settings.Reactive/Akavache.Settings.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-settings-reactive"
+    },
+    {
+      "package": "Akavache.Sqlite3",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Sqlite3/Akavache.Sqlite3.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-sqlite3"
+    },
+    {
+      "package": "Akavache.Sqlite3.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.Sqlite3.Reactive/Akavache.Sqlite3.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-sqlite3-reactive"
+    },
+    {
+      "package": "Akavache.SystemTextJson",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.SystemTextJson/Akavache.SystemTextJson.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-systemtextjson"
+    },
+    {
+      "package": "Akavache.SystemTextJson.Bson",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.SystemTextJson.Bson/Akavache.SystemTextJson.Bson.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-systemtextjson-bson"
+    },
+    {
+      "package": "Akavache.SystemTextJson.Bson.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.SystemTextJson.Bson.Reactive/Akavache.SystemTextJson.Bson.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-systemtextjson-bson-reactive"
+    },
+    {
+      "package": "Akavache.SystemTextJson.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.SystemTextJson.Reactive/Akavache.SystemTextJson.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-systemtextjson-reactive"
+    },
+    {
+      "package": "Akavache.V10toV11",
+      "version": "13.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.V10toV11/Akavache.V10toV11.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-v10tov11"
+    },
+    {
+      "package": "Akavache.V10toV11.Reactive",
+      "version": "13.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Akavache/blob/879c4a8e1318c62c84f619e698f46f0e8a118290/src/Akavache.V10toV11.Reactive/Akavache.V10toV11.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net10.0-android",
+        "net462",
+        "net472",
+        "net481",
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net10.0-macos",
+        "net10.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Akavache.md#akavache-v10tov11-reactive"
+    },
+    {
+      "package": "Refit",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit/Refit.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "Refit.HttpClientFactory",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit.HttpClientFactory/Refit.HttpClientFactory.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "Refit.Newtonsoft.Json",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit.Newtonsoft.Json/Refit.Newtonsoft.Json.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "Refit.Xml",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit.Xml/Refit.Xml.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "Refit.Reflection",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit.Reflection/Refit.Reflection.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "Refit.Testing",
+      "version": "16.3.0",
+      "track": "stable",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/refit/blob/053873c309b518d21aa128c246ff8c8b2e38bed4/src/Refit.Testing/Refit.Testing.csproj",
+      "frameworks": [
+        "net462",
+        "net470",
+        "net471",
+        "net472",
+        "net48",
+        "net481",
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Services/Variants/Refit.md"
+    },
+    {
+      "package": "ReactiveUI.Disposables",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Disposables/ReactiveUI.Disposables.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/CoreOnly/CoreContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives/ReactiveUI.Primitives.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Primitives/CoreOnly/CoreContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Async",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Async/ReactiveUI.Primitives.Async.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/AsyncCoreOnly/AsyncContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Async.Core",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Async.Core/ReactiveUI.Primitives.Async.Core.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/AsyncCoreOnly/AsyncContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Async.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Async.Reactive/ReactiveUI.Primitives.Async.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/AsyncCoreOnly/AsyncContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Avalonia",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Avalonia/ReactiveUI.Primitives.Avalonia.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Avalonia.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Avalonia.Reactive/ReactiveUI.Primitives.Avalonia.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Blazor",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Blazor/ReactiveUI.Primitives.Blazor.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Blazor.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Blazor.Reactive/ReactiveUI.Primitives.Blazor.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Core",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Core/ReactiveUI.Primitives.Core.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/CoreOnly/CoreContract.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Maui",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Maui/ReactiveUI.Primitives.Maui.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Maui.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Maui.Reactive/ReactiveUI.Primitives.Maui.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net11.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.ObservableEvents",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.ObservableEvents/ReactiveUI.Primitives.ObservableEvents.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/Lessons/TelemetrySession.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.R3Bridge.Generator",
+      "version": "9.0.0",
+      "track": "R3",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.R3Bridge.Generator/ReactiveUI.Primitives.R3Bridge.Generator.csproj",
+      "frameworks": [
+        "netstandard2.0"
+      ],
+      "example": "samples/BookListings/Group01/Primitives/Listing18.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Reactive/ReactiveUI.Primitives.Reactive.csproj",
+      "frameworks": [
+        "net8.0",
+        "net9.0",
+        "net10.0",
+        "net11.0",
+        "net462",
+        "net472",
+        "net48",
+        "net481",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-ios",
+        "net10.0-tvos",
+        "net10.0-macos",
+        "net10.0-maccatalyst",
+        "net11.0-ios",
+        "net11.0-tvos",
+        "net11.0-macos",
+        "net11.0-maccatalyst"
+      ],
+      "example": "samples/Ecosystem/Primitives/ReactiveTrack/Compatibility.cs"
+    },
+    {
+      "package": "ReactiveUI.Primitives.Uno",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Uno/ReactiveUI.Primitives.Uno.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-desktop",
+        "net10.0-browserwasm",
+        "net11.0",
+        "net11.0-desktop",
+        "net11.0-browserwasm",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net11.0-ios"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Uno.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Uno.Reactive/ReactiveUI.Primitives.Uno.Reactive.csproj",
+      "frameworks": [
+        "net10.0",
+        "net10.0-desktop",
+        "net10.0-browserwasm",
+        "net11.0",
+        "net11.0-desktop",
+        "net11.0-browserwasm",
+        "net10.0-android",
+        "net11.0-android",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0",
+        "net10.0-ios",
+        "net11.0-ios"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.WinForms",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.WinForms/ReactiveUI.Primitives.WinForms.csproj",
+      "frameworks": [
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.WinForms.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.WinForms.Reactive/ReactiveUI.Primitives.WinForms.Reactive.csproj",
+      "frameworks": [
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.WinUI",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.WinUI/ReactiveUI.Primitives.WinUI.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.WinUI.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.WinUI.Reactive/ReactiveUI.Primitives.WinUI.Reactive.csproj",
+      "frameworks": [
+        "net8.0-windows10.0.19041.0",
+        "net9.0-windows10.0.19041.0",
+        "net10.0-windows10.0.19041.0",
+        "net11.0-windows10.0.19041.0"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Wpf",
+      "version": "9.0.0",
+      "track": "lean",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Wpf/ReactiveUI.Primitives.Wpf.csproj",
+      "frameworks": [
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    },
+    {
+      "package": "ReactiveUI.Primitives.Wpf.Reactive",
+      "version": "9.0.0",
+      "track": "System.Reactive",
+      "source_only": false,
+      "upstream_project": "https://github.com/reactiveui/Primitives/blob/56523df08d686aba128e0abef660a855fd7951f3/src/ReactiveUI.Primitives.Wpf.Reactive/ReactiveUI.Primitives.Wpf.Reactive.csproj",
+      "frameworks": [
+        "net8.0-windows",
+        "net9.0-windows",
+        "net10.0-windows",
+        "net11.0-windows",
+        "net462",
+        "net472",
+        "net48",
+        "net481"
+      ],
+      "example": "samples/Ecosystem/Primitives/README.md",
+      "example_kind": "reader setup and source-reference exercises",
+      "book_chapter": 30
+    }
+  ]
+}

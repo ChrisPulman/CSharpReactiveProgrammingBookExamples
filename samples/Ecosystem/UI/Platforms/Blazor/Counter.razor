@@ -1,0 +1,8 @@
+@namespace Book.Platforms
+@inherits ReactiveUI.Blazor.ReactiveComponentBase<CounterViewModel>
+<p>Count: @ViewModel?.Count</p>
+<button @onclick="Increment">Increment</button>
+@code {
+    protected override void OnInitialized() { ViewModel = new CounterViewModel(); base.OnInitialized(); }
+    private void Increment() => ((System.Windows.Input.ICommand)ViewModel!.Increment).Execute(null);
+}

@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/Mqtt/" />
+  <Folder Name="/Mqtt/Lean/">
+    <Project Path="Mqtt/Lean/Mqtt.Lean.csproj" />
+  </Folder>
+  <Folder Name="/Mqtt/Reactive/">
+    <Project Path="Mqtt/Reactive/Mqtt.Reactive.csproj" />
+  </Folder>
+  <Folder Name="/Mqtt/ReactiveTests/">
+    <Project Path="Mqtt/ReactiveTests/Mqtt.Reactive.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Mqtt/Tests/">
+    <Project Path="Mqtt/Tests/Mqtt.Tests.csproj" />
+  </Folder>
+  <Project Path="Collections.Tests/Collections.Tests.csproj" />
+  <Project Path="Collections/Collections.csproj" />
+  <Project Path="Integrated.Tests/Integrated.Tests.csproj" />
+  <Project Path="Integrated/Integrated.csproj" />
+  <Project Path="IoT.Tests/IoT.Tests.csproj" />
+  <Project Path="IoT/IoT.csproj" />
+</Solution>

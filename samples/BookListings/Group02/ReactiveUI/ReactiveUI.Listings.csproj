@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><LangVersion>14</LangVersion><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ReactiveUI.Reactive" Version="26.0.1" />
+    <PackageReference Include="ReactiveUI.Binding.Reactive" Version="9.1.0" />
+    <PackageReference Include="ReactiveUI.SourceGenerators" Version="4.2.0" PrivateAssets="all" />
+    <PackageReference Include="DynamicData" Version="9.4.33" />
+  </ItemGroup>
+  <ItemGroup><Compile Remove="Tests/**/*.cs;Wpf/**/*.cs;Blazor/**/*.cs" /></ItemGroup>
+</Project>

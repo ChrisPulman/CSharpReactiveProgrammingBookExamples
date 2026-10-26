@@ -1,0 +1,18 @@
+// Source-reviewed Android host fragment: requires net10.0-android36.0 and Android SDK.
+// Packages: ReactiveUI.AndroidX26.0.1, ReactiveUI.Validation.AndroidX8.1.0.
+using Google.Android.Material.TextField;
+using ReactiveUI;
+using ReactiveUI.AndroidX;
+using ReactiveUI.Validation.Extensions;
+using Book.UI;
+
+public sealed class RegistrationActivity : ReactiveAppCompatActivity<Registration>
+{
+    public void BindNameErrors(TextInputLayout nameLayout)
+    {
+        this.WhenActivated(disposables =>
+        {
+            disposables.Add(this.BindValidation(ViewModel, vm => vm.Name, nameLayout));
+        });
+    }
+}

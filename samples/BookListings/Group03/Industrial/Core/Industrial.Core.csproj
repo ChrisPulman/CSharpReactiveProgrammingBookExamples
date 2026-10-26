@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Listings.cs" />
+    <PackageReference Include="ReactiveList.Reactive" Version="5.5.0" />
+    <PackageReference Include="IoT-Driver.S7PlcRx.Reactive" Version="2.0.0" />
+  </ItemGroup>
+</Project>

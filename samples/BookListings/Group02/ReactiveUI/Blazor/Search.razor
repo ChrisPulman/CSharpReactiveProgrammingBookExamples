@@ -1,0 +1,59 @@
+@page "/search"
+@namespace BookListings.BlazorExamples
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@using ReactiveUI.Blazor
+@using ReactiveUI.Primitives.Async
+@inherits ReactiveComponentBase<SearchViewModel>
+@implements IAsyncDisposable
+@inject ISearchService SearchService
+@inject SearchViewModel Model
+
+<input value="@ViewModel!.Query" @oninput="OnInput" />
+<button @onclick="SearchAsync">Search</button>
+@foreach (var item in ViewModel.Results)
+{
+    <p>@item.Title</p>
+}
+
+@code {
+    private readonly CancellationTokenSource _dispose = new();
+    private IAsyncDisposable? _subscription;
+    protected override void OnInitialized()
+    {
+        ViewModel = Model;
+        base.OnInitialized();
+    }
+    protected override async Task OnInitializedAsync()
+    {
+        _subscription = await ViewModel!.SearchResults.SubscribeAsync(
+            async (items, ct) =>
+            {
+                ct.ThrowIfCancellationRequested();
+                await InvokeAsync(() =>
+                {
+                    ViewModel.Results = items;
+                    StateHasChanged();
+                });
+            }, _dispose.Token);
+    }
+    private void OnInput(ChangeEventArgs e) => ViewModel!.Query = e.Value?.ToString() ?? string.Empty;
+    private async Task SearchAsync()
+    {
+        if (string.IsNullOrWhiteSpace(ViewModel!.Query)) return;
+        try
+        {
+            var items = await SearchService.SearchAsync(ViewModel.Query, _dispose.Token);
+            await ViewModel.PublishResultsAsync(items, _dispose.Token);
+        }
+        catch (OperationCanceledException) when (_dispose.IsCancellationRequested) { }
+    }
+    public async ValueTask DisposeAsync()
+    {
+        await _dispose.CancelAsync();
+        if (_subscription is not null) await _subscription.DisposeAsync();
+        _dispose.Dispose();
+        Dispose(true);
+        GC.SuppressFinalize(this);
+    }
+}

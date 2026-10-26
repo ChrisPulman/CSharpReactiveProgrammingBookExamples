@@ -1,0 +1,24 @@
+using ReactiveUI.Reactive;
+using ReactiveUI.Reactive.Builder;
+using ReactiveUI.Reactive.Maui;
+using Microsoft.Maui.Controls;
+namespace Book.Platforms;
+public sealed class CounterPage : ReactiveContentPage<CounterViewModel>
+{
+    public Label CountLabel { get; } = new();
+    public Button IncrementButton { get; } = new() { Text = "Increment" };
+    public CounterPage()
+    {
+        Content = new VerticalStackLayout { Children = { CountLabel, IncrementButton } };
+        ViewModel = new CounterViewModel();
+        this.WhenActivated(disposables =>
+        {
+            disposables.Add(this.OneWayBind(ViewModel, vm => vm.Count, v => v.CountLabel.Text, count => count.ToString()));
+            disposables.Add(this.BindCommand(ViewModel, vm => vm.Increment, v => v.IncrementButton));
+        });
+    }
+    // Invoke with the application's dispatcher during native UI startup.
+    public static void Configure(Microsoft.Maui.Dispatching.IDispatcher dispatcher) =>
+        RxAppBuilder.CreateReactiveUIBuilder().WithMaui(dispatcher).BuildApp();
+}
+

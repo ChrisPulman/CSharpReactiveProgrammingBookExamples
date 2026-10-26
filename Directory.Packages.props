@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Example projects record their exact release pins in PackageReference items. -->
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+</Project>

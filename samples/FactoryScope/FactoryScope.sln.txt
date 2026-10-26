@@ -1,0 +1,17 @@
+This folder now includes a real FactoryScope.slnx solution file for the companion sample family.
+
+Primary solution file:
+- FactoryScope.slnx
+
+Projects currently included:
+- src/FactoryScope.Domain/FactoryScope.Domain.csproj
+- src/FactoryScope.Application/FactoryScope.Application.csproj
+- src/FactoryScope.Infrastructure/FactoryScope.Infrastructure.csproj
+- src/FactoryScope.Edge/FactoryScope.Edge.csproj
+- src/FactoryScope.Dashboard.Wpf/FactoryScope.Dashboard.Wpf.csproj
+- src/FactoryScope.Simulator/FactoryScope.Simulator.csproj
+- src/FactoryScope.Blazor/FactoryScope.Blazor.csproj
+- src/FactoryScope.Application.Tests/FactoryScope.Application.Tests.csproj
+- src/FactoryScope.Blazor.Tests/FactoryScope.Blazor.Tests.csproj
+
+This note is retained only as a lightweight human-readable companion to the real .slnx file.

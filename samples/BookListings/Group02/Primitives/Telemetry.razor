@@ -1,0 +1,11 @@
+@using Microsoft.AspNetCore.Components
+@inherits ReactiveUI.Primitives.Blazor.Components.ReactiveComponentBase
+<section class="telemetry"><strong>@_tag</strong><span>@_value.ToString("F2")</span></section>
+@code {
+    private string _tag = "unknown";
+    private double _value;
+    [Inject] public required TelemetryViewModel ViewModel { get; init; }
+    protected override void OnInitialized() =>
+        Observe(ViewModel.CurrentReading.Changed, reading => { _tag = reading.Tag; _value = reading.Value; }, onError: null, onCompleted: null, refreshAfterCallbacks: true);
+}
+
