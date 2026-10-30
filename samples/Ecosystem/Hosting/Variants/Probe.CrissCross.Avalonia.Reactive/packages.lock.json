@@ -4,12 +4,12 @@
     "net10.0": {
       "CrissCross.Avalonia.Reactive": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "vr2lkZTvZgB41dvRzNNrXkBRGM9VmZO05ks1KiL/9erKovrJ7//Z44rIFGUV1LnQPobAO1Vu0llcUfx6x/Vzrw==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "scBAHQ4KzGJ0Ss/C2nc1cRDvHpW8dE6sf7hJeRrH0QuAIp0QAWyBoSBgnnu42L31WZjpAdHclj/zF9XgDQvZDw==",
         "dependencies": {
           "Avalonia": "12.1.3",
-          "CrissCross.Reactive": "5.0.1",
+          "CrissCross.Reactive": "5.0.2",
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Avalonia.Reactive": "12.1.6",
           "ReactiveUI.Binding.Reactive": "9.1.0",
@@ -44,8 +44,8 @@
       },
       "CrissCross.Reactive": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "1BfhvgwouFKHFUF6koWy/mxSYx70DtbvAI50tCtqHvuJCSlZ9ZxqxkFDu7h5aB0FR0A4lQvpyFWd2dFXPigXPQ==",
+        "resolved": "5.0.2",
+        "contentHash": "V/LF183RYF5BaY1ZUhygd4W4VD/bt8FUEeh2lwfNWtX1sw7sp/qWtCzRGKl19cK7cQVkgOrmX4uSMTdC7ZHO2w==",
         "dependencies": {
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Binding.Reactive": "9.1.0",
