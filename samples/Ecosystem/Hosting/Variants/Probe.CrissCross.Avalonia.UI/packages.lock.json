@@ -4,19 +4,20 @@
     "net10.0": {
       "CrissCross.Avalonia.UI": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "zXuOdCSq3gD5VP7pKLs3vJmFKPWHDfJZvxMm6KbxLY2aN62+n2q4l1fB2Snkmc8KfMtsoiKa6LhDE2iY03nuGg==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "oC313bIdrIkmgJPt6Dsdo2rvVilFvznRsh3o0IaVrwkL7udRwa4Fj+agIljtFjWDtxZdKz+dH/K7umgrngXjzg==",
         "dependencies": {
-          "AngleSharp": "1.8.4",
+          "AngleSharp": "1.8.5",
           "Avalonia": "12.1.3",
           "Avalonia.Desktop": "12.1.3",
+          "Avalonia.Skia": "12.1.3",
           "Avalonia.Themes.Fluent": "12.1.3",
           "CP.Extensions.Hosting.Avalonia": "6.1.1",
           "CP.Extensions.Hosting.MainUIThread": "6.1.1",
           "CP.Extensions.Hosting.ReactiveUI.Avalonia": "6.1.1",
-          "CrissCross.Avalonia": "5.0.1",
-          "Markdig": "1.4.0",
+          "CrissCross.Avalonia": "5.0.2",
+          "Markdig": "1.4.1",
           "Microsoft.Extensions.DependencyInjection": "10.0.12",
           "Microsoft.Extensions.Logging": "10.0.12",
           "Microsoft.Extensions.Logging.Debug": "10.0.12",
@@ -32,8 +33,8 @@
       },
       "AngleSharp": {
         "type": "Transitive",
-        "resolved": "1.8.4",
-        "contentHash": "lbwt3oqjyxI6x01NT0kRqnudE+gxLqRAs/X49/iVWyguj6OtRfYCanV1mL+jYZgeeAqnGqWzqi7+s5gdtBF1Ag=="
+        "resolved": "1.8.5",
+        "contentHash": "BUgFIpmkjwMPi6QneHUHaprjUOGSXoWEF/xi/2seHCpnI8XMHACNiC09rn9qL8jbxrP8jWyJ3DnOjsGvXWNGmw=="
       },
       "Avalonia": {
         "type": "Transitive",
@@ -220,8 +221,8 @@
       },
       "CrissCross": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "raBT6s/9664FkwFXiaJS/X7KQWcJGyDPwtq3s7sdMG8B7aSNGWfeGMZrsi6Jex/1qa8h0c4WjEI97lCLeGKEbw==",
+        "resolved": "5.0.2",
+        "contentHash": "OeNrqSWuIyVGkE6CH7GULMzSVIFpQyejFo15fpBlL8KdwHKRmR1NU6F/yOQq6RdNwIUv/NHhLLfo0rBmaNN9Ew==",
         "dependencies": {
           "ReactiveList": "5.5.0",
           "ReactiveUI": "26.0.1",
@@ -235,11 +236,11 @@
       },
       "CrissCross.Avalonia": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "UF5CXbAIuzNlmwS6sg5Zil9puwfLAuVrWBD/76ibcDG+jeuU3W4wxGRclOzmWt9upAQhqwDMRYCSPRiOoPNrJw==",
+        "resolved": "5.0.2",
+        "contentHash": "UGKC+etE5xqDY6sjqNqHNVqZlsuaDiqDs/xCpsIrjLW6plDWyaKdxyCuhKmzIl9CcT465Fuon6g9Klsll6TpWA==",
         "dependencies": {
           "Avalonia": "12.1.3",
-          "CrissCross": "5.0.1",
+          "CrissCross": "5.0.2",
           "ReactiveList": "5.5.0",
           "ReactiveUI": "26.0.1",
           "ReactiveUI.Avalonia": "12.1.6",
@@ -282,8 +283,8 @@
       },
       "Markdig": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "lLhaiI/mNDTNzgLqnmknhf4LjgTqOAyjx5+GNz0X3AxYMxUhmFppF2WVMdER+SDqwhE5wUF1pzs/cuLwFxs7xA=="
+        "resolved": "1.4.1",
+        "contentHash": "laiWlBRnwVqQlY9eWR56+uteUVtR+LpGw0doMSpirFuxdplSi3V59UOGRTepJaE8hJvfKGcCoguIZ8jmUHcEnA=="
       },
       "MicroCom.Runtime": {
         "type": "Transitive",
