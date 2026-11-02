@@ -4,22 +4,21 @@
     "net10.0": {
       "CrissCross.MAUI.Reactive": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "tGYRRIo2sPCOuicbCec8TI2uUkswJDTa2jPIux1IfsdkpDxS/klGwOdguGJuCKSGOu3+KZUQ5WzoRhzq2G6AVA==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "RnRd/lGl9qv8qEY3DsyqsT9pxFTcCVfxkdzuV/s00JWEgaWJZCbD4rfkBbZlpL55BxUSqYnSWDwJNAzO8wnfQw==",
         "dependencies": {
-          "CrissCross.Reactive": "5.0.1",
+          "CrissCross.Reactive": "5.0.2",
           "Microsoft.Extensions.DependencyInjection": "10.0.12",
           "Microsoft.Extensions.Logging": "10.0.12",
           "Microsoft.Maui.Controls": "10.0.110",
-          "Microsoft.Maui.Controls.Compatibility": "10.0.110",
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Binding.Reactive": "9.1.0",
           "ReactiveUI.Core": "26.0.1",
           "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Maui.Reactive": "26.0.1",
           "ReactiveUI.Primitives": "9.0.0",
           "ReactiveUI.Primitives.Core": "9.0.0",
+          "ReactiveUI.Primitives.Maui.Reactive": "9.0.0",
           "ReactiveUI.Primitives.Reactive": "9.0.0",
           "ReactiveUI.Reactive": "26.0.1",
           "ReactiveUI.SourceGenerators": "4.2.0"
@@ -27,8 +26,8 @@
       },
       "CrissCross.Reactive": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "1BfhvgwouFKHFUF6koWy/mxSYx70DtbvAI50tCtqHvuJCSlZ9ZxqxkFDu7h5aB0FR0A4lQvpyFWd2dFXPigXPQ==",
+        "resolved": "5.0.2",
+        "contentHash": "V/LF183RYF5BaY1ZUhygd4W4VD/bt8FUEeh2lwfNWtX1sw7sp/qWtCzRGKl19cK7cQVkgOrmX4uSMTdC7ZHO2w==",
         "dependencies": {
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Binding.Reactive": "9.1.0",
@@ -152,17 +151,6 @@
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
         }
       },
-      "Microsoft.Maui.Controls.Compatibility": {
-        "type": "Transitive",
-        "resolved": "10.0.110",
-        "contentHash": "Oq7iCfgaK9Qte/a+ZutoCvrKCwHdzoIkawD/4g24yZbcE7MVtybI3O2jHQ80kxIkwSg8g+qQeq28T7swz6Mpdg==",
-        "dependencies": {
-          "Microsoft.Extensions.Configuration": "10.0.0",
-          "Microsoft.Extensions.Logging.Abstractions": "10.0.0",
-          "Microsoft.Maui.Controls.Core": "10.0.110",
-          "Microsoft.Maui.Controls.Xaml": "10.0.110"
-        }
-      },
       "Microsoft.Maui.Controls.Core": {
         "type": "Transitive",
         "resolved": "10.0.110",
@@ -225,20 +213,6 @@
           "ReactiveUI.Primitives.Reactive": "9.0.0"
         }
       },
-      "ReactiveUI.Binding.Maui.Reactive": {
-        "type": "Transitive",
-        "resolved": "9.1.0",
-        "contentHash": "10wfZAz1gt3MYwIb6+a5j7AtkR2Dy0r38RX/8L/pQl+qwxNqUBJDgYpOYEcpG1odtO0ronfqC1+NdiuYEOswSw==",
-        "dependencies": {
-          "Microsoft.Maui.Controls": "10.0.110",
-          "Microsoft.Maui.Controls.Compatibility": "10.0.110",
-          "ReactiveUI.Binding.Reactive": "9.1.0",
-          "ReactiveUI.Primitives.Maui.Reactive": "9.0.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "Splat": "21.0.0",
-          "System.Reactive": "7.0.0"
-        }
-      },
       "ReactiveUI.Binding.Reactive": {
         "type": "Transitive",
         "resolved": "9.1.0",
@@ -265,27 +239,6 @@
         "type": "Transitive",
         "resolved": "9.0.0",
         "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
-      },
-      "ReactiveUI.Maui.Reactive": {
-        "type": "Transitive",
-        "resolved": "26.0.1",
-        "contentHash": "QsLxgfZcYE+f/86xub1ZuWRyZS/IGc1cIqUp8dpcIp9fza636jBkRXw1/jFWTMKlRfFv+Bg53tv+6bF4l/BJ9A==",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyInjection": "10.0.12",
-          "Microsoft.Maui.Controls": "10.0.110",
-          "Microsoft.Maui.Controls.Compatibility": "10.0.110",
-          "ReactiveUI.Binding.Maui.Reactive": "9.1.0",
-          "ReactiveUI.Binding.Reactive": "9.1.0",
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0",
-          "ReactiveUI.Primitives.Maui.Reactive": "9.0.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "ReactiveUI.Reactive": "26.0.1",
-          "ReactiveUI.SourceGenerators": "4.2.0",
-          "Splat": "21.0.0",
-          "System.Reactive": "7.0.0"
-        }
       },
       "ReactiveUI.Primitives": {
         "type": "Transitive",
