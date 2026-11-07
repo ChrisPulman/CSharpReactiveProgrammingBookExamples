@@ -4,13 +4,13 @@
     "net10.0-windows10.0.19041": {
       "CrissCross.WinForms": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "thVqXlLNx6Daj+tLVJ0UYFldH2wem23hOd70Ab3oat0MsqamFOXSR0/pnY1z1M1X/jQZo859eXYyETPRzzZd4w==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "VL+lMhVk9NfJeoqXb0AmYwJx86BZUAJeuS+FjUWXguUE9UG0nQA34MDBcztKXnbUKLqv50BE7aiewXhYiGlchw==",
         "dependencies": {
           "CP.Extensions.Hosting.MainUIThread": "6.1.1",
           "CP.Extensions.Hosting.ReactiveUI.WinForms": "6.1.1",
-          "CrissCross": "5.0.1",
+          "CrissCross": "5.0.2",
           "Microsoft.Extensions.DependencyInjection": "10.0.12",
           "Microsoft.Extensions.Logging": "10.0.12",
           "Microsoft.Extensions.Logging.Debug": "10.0.12",
@@ -90,8 +90,8 @@
       },
       "CrissCross": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "raBT6s/9664FkwFXiaJS/X7KQWcJGyDPwtq3s7sdMG8B7aSNGWfeGMZrsi6Jex/1qa8h0c4WjEI97lCLeGKEbw==",
+        "resolved": "5.0.2",
+        "contentHash": "OeNrqSWuIyVGkE6CH7GULMzSVIFpQyejFo15fpBlL8KdwHKRmR1NU6F/yOQq6RdNwIUv/NHhLLfo0rBmaNN9Ew==",
         "dependencies": {
           "ReactiveList": "5.5.0",
           "ReactiveUI": "26.0.1",
@@ -340,7 +340,8 @@
           "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.12",
           "Microsoft.Extensions.Logging": "10.0.12",
           "Microsoft.Extensions.Logging.Abstractions": "10.0.12",
-          "Microsoft.Extensions.Options": "10.0.12"
+          "Microsoft.Extensions.Options": "10.0.12",
+          "System.Diagnostics.EventLog": "10.0.12"
         }
       },
       "Microsoft.Extensions.Logging.EventSource": {
@@ -555,6 +556,11 @@
           "ReactiveUI.Disposables": "7.1.0",
           "Splat.Core": "21.0.0"
         }
+      },
+      "System.Diagnostics.EventLog": {
+        "type": "Transitive",
+        "resolved": "10.0.12",
+        "contentHash": "sOZM+VyRj1pg/ItlHsvrSbjws6oGqZveTzTNBGZ9ziwRDyKsOF3ub6vhvOdxotCIqtlnyHAIwP5sLNvgiZC+pQ=="
       }
     }
   }
