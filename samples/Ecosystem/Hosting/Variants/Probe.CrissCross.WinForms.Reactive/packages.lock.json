@@ -4,11 +4,11 @@
     "net10.0-windows10.0.19041": {
       "CrissCross.WinForms.Reactive": {
         "type": "Direct",
-        "requested": "[5.0.1, )",
-        "resolved": "5.0.1",
-        "contentHash": "xxRycVdBYdl/TCD5lch8GAQ2ed0H7HfvmzWRR9z+1lnMw3utLIhScGGk3GO5SHh4/QajPUdBSwMlgUt+COKXxw==",
+        "requested": "[5.0.2, )",
+        "resolved": "5.0.2",
+        "contentHash": "Z7jpqXl8PQ67O3vK+AWexQOrvaDXuPLFsnDoKM8MpQWndppyl8iqv2Gg1pU+S12rAnSsOxntUu3+Fku+Nd9uUQ==",
         "dependencies": {
-          "CrissCross.Reactive": "5.0.1",
+          "CrissCross.Reactive": "5.0.2",
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Binding.Reactive": "9.1.0",
           "ReactiveUI.Core": "26.0.1",
@@ -23,8 +23,8 @@
       },
       "CrissCross.Reactive": {
         "type": "Transitive",
-        "resolved": "5.0.1",
-        "contentHash": "1BfhvgwouFKHFUF6koWy/mxSYx70DtbvAI50tCtqHvuJCSlZ9ZxqxkFDu7h5aB0FR0A4lQvpyFWd2dFXPigXPQ==",
+        "resolved": "5.0.2",
+        "contentHash": "V/LF183RYF5BaY1ZUhygd4W4VD/bt8FUEeh2lwfNWtX1sw7sp/qWtCzRGKl19cK7cQVkgOrmX4uSMTdC7ZHO2w==",
         "dependencies": {
           "ReactiveList.Reactive": "5.5.0",
           "ReactiveUI.Binding.Reactive": "9.1.0",
