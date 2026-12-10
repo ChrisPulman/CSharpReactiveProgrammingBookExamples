@@ -5,6 +5,7 @@
   <Folder Name="/samples/Ecosystem/Windows/WpfReactive/">
     <Project Path="samples/Ecosystem/Windows/WpfReactive/WpfReactive.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Windows/" />
   <Folder Name="/samples/Ecosystem/Windows/AvaloniaLean/">
     <Project Path="samples/Ecosystem/Windows/AvaloniaLean/AvaloniaLean.csproj" />
   </Folder>
@@ -20,6 +21,7 @@
   <Folder Name="/samples/Ecosystem/Windows/CombinedWpf/">
     <Project Path="samples/Ecosystem/Windows/CombinedWpf/CombinedWpf.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/Variants/" />
   <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Avalonia/">
     <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CP.Extensions.Hosting.Avalonia/Probe.CP.Extensions.Hosting.Avalonia.csproj" />
   </Folder>
@@ -146,6 +148,7 @@
   <Folder Name="/samples/Ecosystem/Hosting/Variants/Probe.CrissCross/">
     <Project Path="samples/Ecosystem/Hosting/Variants/Probe.CrissCross/Probe.CrissCross.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Hosting/" />
   <Folder Name="/samples/Ecosystem/Hosting/Hosting.Console/">
     <Project Path="samples/Ecosystem/Hosting/Hosting.Console/Hosting.Console.csproj" />
   </Folder>
@@ -185,6 +188,7 @@
   <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Autofac/">
     <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Autofac/Example.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/UI/Platforms/" />
   <Folder Name="/samples/Ecosystem/UI/Platforms/Avalonia.Autofac.Reactive/">
     <Project Path="samples/Ecosystem/UI/Platforms/Avalonia.Autofac.Reactive/Example.csproj" />
   </Folder>
@@ -242,6 +246,8 @@
   <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia/">
     <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia/Standalone.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/UI/" />
+  <Folder Name="/samples/Ecosystem/UI/BindingRecipes/" />
   <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/">
     <Project Path="samples/Ecosystem/UI/BindingRecipes/Avalonia.Reactive/Standalone.csproj" />
   </Folder>
@@ -278,6 +284,7 @@
   <Folder Name="/samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/Combined/">
     <Project Path="samples/Ecosystem/UI/BindingRecipes/Wpf.Reactive/Combined/Combined.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Data/Mqtt/" />
   <Folder Name="/samples/Ecosystem/Data/Mqtt/Lean/">
     <Project Path="samples/Ecosystem/Data/Mqtt/Lean/Mqtt.Lean.csproj" />
   </Folder>
@@ -290,6 +297,8 @@
   <Folder Name="/samples/Ecosystem/Data/Mqtt/Tests/">
     <Project Path="samples/Ecosystem/Data/Mqtt/Tests/Mqtt.Tests.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/" />
+  <Folder Name="/samples/Ecosystem/Data/" />
   <Folder Name="/samples/Ecosystem/Data/Collections.Tests/">
     <Project Path="samples/Ecosystem/Data/Collections.Tests/Collections.Tests.csproj" />
   </Folder>
@@ -311,6 +320,8 @@
   <Folder Name="/samples/Ecosystem/Services/Pipeline/Pipeline/">
     <Project Path="samples/Ecosystem/Services/Pipeline/Pipeline/Pipeline.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Services/" />
+  <Folder Name="/samples/Ecosystem/Services/Pipeline/" />
   <Folder Name="/samples/Ecosystem/Services/Pipeline/Pipeline.Tests/">
     <Project Path="samples/Ecosystem/Services/Pipeline/Pipeline.Tests/Pipeline.Tests.csproj" />
   </Folder>
@@ -320,6 +331,7 @@
   <Folder Name="/samples/Ecosystem/Primitives/CoreOnly/">
     <Project Path="samples/Ecosystem/Primitives/CoreOnly/CoreOnly.csproj" />
   </Folder>
+  <Folder Name="/samples/Ecosystem/Primitives/" />
   <Folder Name="/samples/Ecosystem/Primitives/AsyncCoreOnly/">
     <Project Path="samples/Ecosystem/Primitives/AsyncCoreOnly/AsyncCoreOnly.csproj" />
   </Folder>
@@ -329,6 +341,16 @@
   <Folder Name="/samples/Ecosystem/Primitives/Tests/">
     <Project Path="samples/Ecosystem/Primitives/Tests/Tests.csproj" />
   </Folder>
+  <Folder Name="/Config/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="NuGet.Config" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/samples/" />
+  <Folder Name="/samples/BookListings/" />
+  <Folder Name="/samples/BookListings/Group01/" />
   <Folder Name="/samples/BookListings/Group01/Cache/">
     <Project Path="samples/BookListings/Group01/Cache/Cache.csproj" />
   </Folder>
@@ -347,6 +369,7 @@
   <Folder Name="/samples/BookListings/Group01/Views/">
     <Project Path="samples/BookListings/Group01/Views/Views.csproj" />
   </Folder>
+  <Folder Name="/samples/BookListings/Group02/" />
   <Folder Name="/samples/BookListings/Group02/Industrial/">
     <Project Path="samples/BookListings/Group02/Industrial/Industrial.csproj" />
   </Folder>
@@ -383,6 +406,7 @@
   <Folder Name="/samples/BookListings/Group02/ReactiveUI/Wpf/Tests/">
     <Project Path="samples/BookListings/Group02/ReactiveUI/Wpf/Tests/ReactiveUI.Wpf.Listings.Tests.csproj" />
   </Folder>
+  <Folder Name="/samples/BookListings/Group03/" />
   <Folder Name="/samples/BookListings/Group03/Industrial/">
     <Project Path="samples/BookListings/Group03/Industrial/Industrial.csproj" />
   </Folder>
@@ -395,6 +419,7 @@
   <Folder Name="/samples/BookListings/Group03/Streams/Production/">
     <Project Path="samples/BookListings/Group03/Streams/Production/Streams.Core.csproj" />
   </Folder>
+  <Folder Name="/samples/BookListings/Group03/UI/" />
   <Folder Name="/samples/BookListings/Group03/UI/Core/">
     <Project Path="samples/BookListings/Group03/UI/Core/Core.csproj" />
   </Folder>
@@ -419,6 +444,7 @@
   <Folder Name="/samples/BookListings/Group03/UI/Validation/Library/">
     <Project Path="samples/BookListings/Group03/UI/Validation/Library/UiValidation.csproj" />
   </Folder>
+  <Folder Name="/samples/BookListings/Group04/" />
   <Folder Name="/samples/BookListings/Group04/Boundaries/">
     <Project Path="samples/BookListings/Group04/Boundaries/Boundaries.csproj" />
   </Folder>
@@ -431,6 +457,8 @@
   <Folder Name="/samples/BookListings/Group04/Search/">
     <Project Path="samples/BookListings/Group04/Search/Search.csproj" />
   </Folder>
+  <Folder Name="/samples/FactoryScope/" />
+  <Folder Name="/samples/FactoryScope/src/" />
   <Folder Name="/samples/FactoryScope/src/FactoryScope.Application.Tests/">
     <Project Path="samples/FactoryScope/src/FactoryScope.Application.Tests/FactoryScope.Application.Tests.csproj" />
   </Folder>

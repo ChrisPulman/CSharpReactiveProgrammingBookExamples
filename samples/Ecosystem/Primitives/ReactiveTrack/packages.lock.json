@@ -1,51 +1,54 @@
 {
-  "version": 1,
+  "version": 2,
   "dependencies": {
     "net10.0": {
       "ReactiveUI.Primitives.Async.Reactive": {
         "type": "Direct",
-        "requested": "[9.0.0, )",
-        "resolved": "9.0.0",
-        "contentHash": "bG7tXTZxzUCo0lLFg0pIB9+YOUxt5znpB00KTkLd4U8w2LnGC7HhdYLNZ0khg9filerXLDHPTL2EckJR7nNTuQ==",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.1",
+        "contentHash": "etsCPzTNTRAqLWSpfmwodIWJm5qkPV1+8dsGRySs1mPDGgP8tkOUTFRZJSNOTgrETDkPsfHXQvlw8zi06o9OKg==",
         "dependencies": {
-          "ReactiveUI.Primitives.Async.Core": "9.0.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
+          "ReactiveUI.Primitives.Async.Core": "10.4.1",
+          "ReactiveUI.Primitives.Reactive": "10.4.1",
           "System.Reactive": "7.0.0"
         }
       },
       "ReactiveUI.Primitives.Reactive": {
         "type": "Direct",
-        "requested": "[9.0.0, )",
-        "resolved": "9.0.0",
-        "contentHash": "npVaR5VkmgyLGmgElVdZuLiQcI7iIe58QaR3qaqmhtPrdnKzlKhIHrLDGoSgt2NdGbGBY6IOJqZzhv51GIhDgg==",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.1",
+        "contentHash": "GDHDG+9rV7mbyn5bCrH7k3keT7dG+rDl1T+7jTqW/9rY9EQjJSEyvL9soXr6dkSnP2voJvVvXQ8gVPOxfTWMOw==",
         "dependencies": {
-          "ReactiveUI.Primitives.Core": "9.0.0",
+          "ReactiveUI.Primitives.Core": "10.4.1",
           "System.Reactive": "7.0.0"
         }
       },
       "ReactiveUI.Disposables": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
+        "resolved": "10.4.1",
+        "contentHash": "eCdqFQeAY5T/XjEtN4EZM4bDFNgCQQJTPvDA4WN5Pj8STxYz6lkuG4jLrd/zUQOkN+vlVCnDafvB1k/P7L56LA=="
       },
       "ReactiveUI.Primitives.Async.Core": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "6LHMZq/udrouYZ26KDphXPVCgL7bWvpIENh9coek6kj9MC1FWAHo8NkXGu3/crcvlOEi4YE875xfFpnozg1geg==",
+        "type": "CentralTransitive",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.1",
+        "contentHash": "IoA9UPnI+bpE3mvH6bT7XxoHE19WLPNPfB0dChodrlQimYN59tEO7eTytfi7+0EpjC4uUc9w0NZc86/Eow0H4Q==",
         "dependencies": {
-          "ReactiveUI.Primitives.Core": "9.0.0"
+          "ReactiveUI.Primitives.Core": "10.4.1"
         }
       },
       "ReactiveUI.Primitives.Core": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
+        "type": "CentralTransitive",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.1",
+        "contentHash": "spAzs7zz2URXoF1id79LIyC8aBgV+r1/csbT1Hxa2hgc7Qmnc93yRdrlZOz8mHLl+UBC8oKlNUeiOcHVf0Vfhw==",
         "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0"
+          "ReactiveUI.Disposables": "10.4.1"
         }
       },
       "System.Reactive": {
-        "type": "Transitive",
+        "type": "CentralTransitive",
+        "requested": "[7.0.0, )",
         "resolved": "7.0.0",
         "contentHash": "VYaSP2Kt+45GFnr3q7c/b4awT48VvueOJV4jPjdUXi5MxC9mSUy+HkJYtm8rGZ6fC3tNHG9gBu/YwNAR/FYqhg=="
       }

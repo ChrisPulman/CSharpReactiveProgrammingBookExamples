@@ -1,4 +1,4 @@
-using CP.Reactive.Collections;
+using ReactiveList.Reactive.Collections;
 
 namespace BookListings.Industrial;
 public sealed record CurrentValue(string DeviceId, string Point, object? Value, string Quality, DateTimeOffset SourceTime);

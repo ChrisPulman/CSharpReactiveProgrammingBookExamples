@@ -8,10 +8,10 @@
     <Compile Remove="Listing*.cs;Models.cs;Production/**/*.cs" />
     <Compile Include="ListingsTests.cs" />
     <ProjectReference Include="Production/Streams.Core.csproj" />
-    <PackageReference Include="Microsoft.Reactive.Testing" Version="7.0.0" />
-    <PackageReference Include="MQTTnet.Server" Version="5.2.0.1603" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
-    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.2" />
+    <PackageReference Include="Microsoft.Reactive.Testing" />
+    <PackageReference Include="MQTTnet.Server" />
+    <PackageReference Include="TUnit" />
+    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
   </ItemGroup>
 </Project>
 

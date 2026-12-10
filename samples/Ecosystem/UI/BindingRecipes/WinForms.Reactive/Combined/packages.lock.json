@@ -1,178 +1,183 @@
 {
-  "version": 1,
+  "version": 2,
   "dependencies": {
     "net10.0-windows7.0": {
       "ReactiveUI.Binding.SourceGenerators": {
         "type": "Direct",
-        "requested": "[9.1.0, )",
-        "resolved": "9.1.0",
-        "contentHash": "dtLpdPcjW1+BmK9D8Yj92UOiXMDn1wCMLfMyRIvmepScKS8eGbfLMpi+QNJrwaQmtN4CG7KgaLcDRA5mtC5khA=="
-      },
-      "ReactiveUI.Binding.Reactive": {
-        "type": "Transitive",
-        "resolved": "9.1.0",
-        "contentHash": "NBFC53cWyTE1OEzHgXPqKB4+uHMOP9WVPm+3eHxN2gRU1x89xOYhRnu5jBDP8Anu3DrYhtdonhqs+lOxLac2cA==",
-        "dependencies": {
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "Splat": "21.0.0",
-          "System.Reactive": "7.0.0"
-        }
-      },
-      "ReactiveUI.Binding.WinForms.Reactive": {
-        "type": "Transitive",
-        "resolved": "9.1.0",
-        "contentHash": "94iqdELN6R3j4cViN8XL1ktg5LvP1eJVyfLcvTU8w4gv2QovbW+6r+WhDNGlEovKWS6OhkSkhJyQQ2Q/EpCbOA==",
-        "dependencies": {
-          "ReactiveUI.Binding.Reactive": "9.1.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "ReactiveUI.Primitives.WinForms.Reactive": "9.0.0",
-          "Splat": "21.0.0",
-          "System.Reactive": "7.0.0"
-        }
-      },
-      "ReactiveUI.Core": {
-        "type": "Transitive",
-        "resolved": "26.0.1",
-        "contentHash": "rjUMGExdqKsVw85gLmsyhtwnSeGyOXagNjMfpW6R46W0izvJmJwAVrEllrLCqjaJJzlgE5RvnvQJWDInSqh4fQ==",
-        "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0",
-          "ReactiveUI.SourceGenerators": "4.2.0",
-          "Splat": "21.0.0"
-        }
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "nDFVdt6J4z/VFY0b88h9TQADcN6N627DzjkQ4c26CsuBPI/r9Tm8wJNJhUsbykSr7KGE3VBoSHqqodqywPI2QA=="
       },
       "ReactiveUI.Disposables": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "gt5vQ9e7yP/qsv1DbTR9AdwViJwqoHseTwyI/7muKetJMDg60QUv7RZShMj3RIjF48LNiHKABtxPq+Or+42bbA=="
-      },
-      "ReactiveUI.Primitives": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "WmfXpHHBun50DJwTHVDLcFyQIHN/WtaoYJ34GrByFW/CsWgOH0UyjC8h9nul551oRkIvbqBGy3xZiijNdchGRw==",
-        "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0"
-        }
-      },
-      "ReactiveUI.Primitives.Core": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "alULlmIxJycMKxfZeadn5tjjRAP+9+qDX9ryOT9Tg5lQzn0SKQAnmhqMa+9l68ogexrEuK/fUc543KR+kGJCJg==",
-        "dependencies": {
-          "ReactiveUI.Disposables": "9.0.0"
-        }
-      },
-      "ReactiveUI.Primitives.Reactive": {
-        "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "npVaR5VkmgyLGmgElVdZuLiQcI7iIe58QaR3qaqmhtPrdnKzlKhIHrLDGoSgt2NdGbGBY6IOJqZzhv51GIhDgg==",
-        "dependencies": {
-          "ReactiveUI.Primitives.Core": "9.0.0",
-          "System.Reactive": "7.0.0"
-        }
+        "resolved": "10.4.0",
+        "contentHash": "EeLQiK8v95MV89NZiO7CTGgA5r1XWAd78tT/hSOrwMgAxWL51fAshCmX3QoOH102t3qTiVyMq2hN5fd9xtLb5g=="
       },
       "ReactiveUI.Primitives.WinForms.Reactive": {
         "type": "Transitive",
-        "resolved": "9.0.0",
-        "contentHash": "BIp42jmk0RUOTQoDshWBjAsn1mpwVtFK4lIM1Xe4Q4Y05tfVWGosOahXJbkrzgFmaiz9cqAqeWatTzUudazprg==",
+        "resolved": "10.4.0",
+        "contentHash": "juIPXsySjmDEUCN7qEFm9Kbol6tImw+z/QpZKU32P4f5l9t1A95lrqMjE5xdPr2dOutksnY5Nl8BGfThD6BA3w==",
         "dependencies": {
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "System.Reactive": "7.0.0"
-        }
-      },
-      "ReactiveUI.Reactive": {
-        "type": "Transitive",
-        "resolved": "26.0.1",
-        "contentHash": "+JsAEyZnLCm1xluXsyHBrHF94vezbwCgnHHhwCGjO3OoAOuBSmj9hCOz9wJMDhLEHoP0A8+6bFiz/SMye5++/w==",
-        "dependencies": {
-          "ReactiveUI.Binding.Reactive": "9.1.0",
-          "ReactiveUI.Core": "26.0.1",
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "ReactiveUI.SourceGenerators": "4.2.0",
-          "Splat": "21.0.0",
-          "System.Reactive": "7.0.0"
-        }
-      },
-      "ReactiveUI.SourceGenerators": {
-        "type": "Transitive",
-        "resolved": "4.2.0",
-        "contentHash": "hGXWz3yuC6kCLaLHsR+FwAetLlqAoDVY0nMeeRkzQS7yGbmrrPlZwxvcCBJMSbY+PAbEayeBAuezw6lzsXDBGg=="
-      },
-      "ReactiveUI.WinForms.Reactive": {
-        "type": "Transitive",
-        "resolved": "26.0.1",
-        "contentHash": "6OL6cUUV7hdQRR4Muqs9FIJ0hdIrIZC4Ke/olv+lrA4sLbPEwSpM6fwmNMFgzMAa59F/33peQCNn/b3OO3OW+g==",
-        "dependencies": {
-          "ReactiveUI.Binding.Reactive": "9.1.0",
-          "ReactiveUI.Binding.WinForms.Reactive": "9.1.0",
-          "ReactiveUI.Disposables": "9.0.0",
-          "ReactiveUI.Primitives": "9.0.0",
-          "ReactiveUI.Primitives.Core": "9.0.0",
-          "ReactiveUI.Primitives.Reactive": "9.0.0",
-          "ReactiveUI.Primitives.WinForms.Reactive": "9.0.0",
-          "ReactiveUI.Reactive": "26.0.1",
-          "ReactiveUI.SourceGenerators": "4.2.0",
-          "Splat": "21.0.0",
+          "ReactiveUI.Primitives.Reactive": "10.4.0",
           "System.Reactive": "7.0.0"
         }
       },
       "Splat": {
         "type": "Transitive",
-        "resolved": "21.0.0",
-        "contentHash": "famvWFOGoZZ707Rf9EK6kpt+sqhRnky5n0F0X9at/QzWja8KUwEh6pDG/oM3nleyEIUwK1gi9Nw72fDHAsm+og==",
+        "resolved": "22.1.0",
+        "contentHash": "Czwmv4ZK+SEkWp/zVsdWKN+2eRx7ftV+zf6r6u3WTSalzcEhhYhjJWNoWUBCwcffDvy4NWpvwe5K9qggMyT9Bg==",
         "dependencies": {
-          "ReactiveUI.Disposables": "7.1.0",
-          "Splat.Builder": "21.0.0",
-          "Splat.Logging": "21.0.0"
+          "ReactiveUI.Disposables": "10.4.0",
+          "Splat.Builder": "22.1.0",
+          "Splat.Logging": "22.1.0"
         }
       },
       "Splat.Builder": {
         "type": "Transitive",
-        "resolved": "21.0.0",
-        "contentHash": "uUa2VtGjlz/fZrZkbor9uSysP68ZMpA17DbBrIxsbfaRUp6AOdkC5kcxmppx5uuCcG1mQ/wxvqIoYAN4RGrdCw==",
+        "resolved": "22.1.0",
+        "contentHash": "uvUJA/Bq4pWYRg9818VS3v+6Oqm7aN2zHcTZsgK38O+1+HMkbzgf1ZzD3Zm9Ho5LzRw8dR01/UoEHHmWfxqkwQ==",
         "dependencies": {
-          "ReactiveUI.Disposables": "7.1.0",
-          "Splat.Core": "21.0.0"
-        }
-      },
-      "Splat.Core": {
-        "type": "Transitive",
-        "resolved": "21.0.0",
-        "contentHash": "MGsKsMti+M+y1Bq4t8TA/AMp47XGd8/fBhfEZ+EmxgaWLIzRZ2EGXRKEewLx8jKf2RKTqfjcX6hRhG58cU8EFg==",
-        "dependencies": {
-          "ReactiveUI.Disposables": "7.1.0"
+          "ReactiveUI.Disposables": "10.4.0",
+          "Splat.Core": "22.1.0"
         }
       },
       "Splat.Logging": {
         "type": "Transitive",
-        "resolved": "21.0.0",
-        "contentHash": "jNnsXXcbksP2rsOMeIFDzm0jputFm11S/1eQxq9U9+dQ7ES4zECl/q7EytG+Z1iogClr4LRDefMlnKiIi7CEsQ==",
+        "resolved": "22.1.0",
+        "contentHash": "x3+OISTT0HXYaEbZ3gReJtJFxiBnV+cVZxJnY6NFU2MazxaB79TCHd8AYNtCpGYhvc1BX33Vyvn4H08yQ3Ii8Q==",
         "dependencies": {
-          "ReactiveUI.Disposables": "7.1.0",
-          "Splat.Core": "21.0.0"
+          "ReactiveUI.Disposables": "10.4.0",
+          "Splat.Core": "22.1.0"
         }
-      },
-      "System.Reactive": {
-        "type": "Transitive",
-        "resolved": "7.0.0",
-        "contentHash": "VYaSP2Kt+45GFnr3q7c/b4awT48VvueOJV4jPjdUXi5MxC9mSUy+HkJYtm8rGZ6fC3tNHG9gBu/YwNAR/FYqhg=="
       },
       "example": {
         "type": "Project",
         "dependencies": {
-          "ReactiveUI.Winforms.Reactive": "[26.0.1, )"
+          "ReactiveUI.Winforms.Reactive": "[28.1.0, )"
         }
       },
       "standalone": {
         "type": "Project",
         "dependencies": {
-          "ReactiveUI.Binding.WinForms.Reactive": "[9.1.0, )"
+          "ReactiveUI.Binding.WinForms.Reactive": "[12.2.0, )"
         }
+      },
+      "ReactiveUI.Binding.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "o12ppgiIkOuMBJ3295uwD3MILDWUzaJwAXzIcf9Kl5khgqBqc4z7gHJyOZT8hBCJdRXJhStSsla3lkS6jGGTxQ==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Reactive": "10.4.0",
+          "Splat": "22.1.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "ReactiveUI.Binding.WinForms.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[12.2.0, )",
+        "resolved": "12.2.0",
+        "contentHash": "pgztgC+DYPmcXyfzsu0sUcM+/iXbAga1x12gIfQWXkQstxLZDnht+JtuLlGgSIZt0d1JJTYkqjd2Ym2QA+Nsow==",
+        "dependencies": {
+          "ReactiveUI.Binding.Reactive": "12.2.0",
+          "ReactiveUI.Primitives.Reactive": "10.4.0",
+          "ReactiveUI.Primitives.WinForms.Reactive": "10.4.0",
+          "Splat": "22.1.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "ReactiveUI.Core": {
+        "type": "CentralTransitive",
+        "requested": "[28.1.0, )",
+        "resolved": "28.1.0",
+        "contentHash": "AgueWQoZ2wh13imue7EgGYBERercA1XBj/h9j+97iGjqtxh3EINvkbFzEx/iZN6Mb1r6TZjei9FtBd1ts8+X9g==",
+        "dependencies": {
+          "ReactiveUI.Primitives": "10.4.0",
+          "ReactiveUI.SourceGenerators": "7.2.0",
+          "Splat": "22.1.0"
+        }
+      },
+      "ReactiveUI.Primitives": {
+        "type": "CentralTransitive",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.0",
+        "contentHash": "UEwBF/V4nkL2i7+EOtm6o0+YBDLAme4IfUQiXLkIr2tBYfiSWoZvakZnuMS7WPLRchdSFfSz8V3Zmta2AeqJdw==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "10.4.0",
+          "ReactiveUI.Primitives.Core": "10.4.0"
+        }
+      },
+      "ReactiveUI.Primitives.Core": {
+        "type": "CentralTransitive",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.0",
+        "contentHash": "dBz6UtJjCbBPk8oZ1YJLWR+CW2IFtMgAuPrkO0Es2qxbMr0giKb0xmuxXGDRzqNi8AUz03BpqKnNmdm/DBpDKA==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "10.4.0"
+        }
+      },
+      "ReactiveUI.Primitives.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[10.4.1, )",
+        "resolved": "10.4.0",
+        "contentHash": "CczbaISkCJMAVLYsHWNsu7YAWgC9L2iunI81++ALkqgOfn1HLoMsQ8o10DzJFGzcXH3VJ3ZBUIUnVMtqiqUphg==",
+        "dependencies": {
+          "ReactiveUI.Primitives.Core": "10.4.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "ReactiveUI.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[28.1.0, )",
+        "resolved": "28.1.0",
+        "contentHash": "nsQB0y3dFtxsJJkEmVBuBa1qe5UETXErqM00wIu4MnBwFw1JapspSJWDqqPtForqkDzTcHSYX/KD/UgBdL1now==",
+        "dependencies": {
+          "ReactiveUI.Binding.Reactive": "12.2.0",
+          "ReactiveUI.Core": "28.1.0",
+          "ReactiveUI.Primitives": "10.4.0",
+          "ReactiveUI.Primitives.Reactive": "10.4.0",
+          "ReactiveUI.SourceGenerators": "7.2.0",
+          "Splat": "22.1.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "ReactiveUI.SourceGenerators": {
+        "type": "CentralTransitive",
+        "requested": "[7.2.0, )",
+        "resolved": "7.2.0",
+        "contentHash": "SiU9CuyomTMdPSPOH7Xgynjk9VldSPe0NKS8U32YGM7yfLai3QXdhgL5HwSHZqWdcDFTNOcQ99KzpzVNwZfx2Q=="
+      },
+      "ReactiveUI.WinForms.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[28.1.0, )",
+        "resolved": "28.1.0",
+        "contentHash": "Aiwtar6WuI0vOIuxl0dPrZ23JbRUn9ACYFbZHC/nriachVzGeaVmD0DENYwQMT6sruR+cM0/R0Flt7pRy7O3mA==",
+        "dependencies": {
+          "ReactiveUI.Binding.Reactive": "12.2.0",
+          "ReactiveUI.Binding.WinForms.Reactive": "12.2.0",
+          "ReactiveUI.Primitives": "10.4.0",
+          "ReactiveUI.Primitives.Reactive": "10.4.0",
+          "ReactiveUI.Primitives.WinForms.Reactive": "10.4.0",
+          "ReactiveUI.Reactive": "28.1.0",
+          "ReactiveUI.SourceGenerators": "7.2.0",
+          "Splat": "22.1.0",
+          "System.Reactive": "7.0.0"
+        }
+      },
+      "Splat.Core": {
+        "type": "CentralTransitive",
+        "requested": "[23.0.0, )",
+        "resolved": "22.1.0",
+        "contentHash": "pXSyD5YDfAuJQDj/PE8he7szBb5lFp8dHbrsRcf2bMMGFF/SFD28oklijBT/W+VXJblrNkEtoq2IOsWHIlI7FQ==",
+        "dependencies": {
+          "ReactiveUI.Disposables": "10.4.0"
+        }
+      },
+      "System.Reactive": {
+        "type": "CentralTransitive",
+        "requested": "[7.0.0, )",
+        "resolved": "7.0.0",
+        "contentHash": "VYaSP2Kt+45GFnr3q7c/b4awT48VvueOJV4jPjdUXi5MxC9mSUy+HkJYtm8rGZ6fC3tNHG9gBu/YwNAR/FYqhg=="
       }
     }
   }

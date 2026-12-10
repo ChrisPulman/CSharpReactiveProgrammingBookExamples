@@ -1,15 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
-<PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><TreatWarningsAsErrors>true</TreatWarningsAsErrors><RefitGeneratedRequestBuilding>true</RefitGeneratedRequestBuilding></PropertyGroup>
 <ItemGroup>
 
-<PackageReference Include="ReactiveUI.Reactive" Version="26.0.1" />
-<PackageReference Include="ReactiveUI.SourceGenerators" Version="4.2.0" PrivateAssets="all" />
-<PackageReference Include="ReactiveUI.Binding.Reactive" Version="9.1.0" />
+<PackageReference Include="ReactiveUI.Reactive" />
+<PackageReference Include="ReactiveUI.SourceGenerators" PrivateAssets="all" />
+<PackageReference Include="ReactiveUI.Binding.Reactive" />
 
-<PackageReference Include="DynamicData" Version="9.4.33" />
-<PackageReference Include="Refit" Version="16.3.0" />
-<PackageReference Include="Akavache.Sqlite3" Version="13.0.0" />
-<PackageReference Include="Akavache.SystemTextJson" Version="13.0.0" />
+<PackageReference Include="DynamicData" />
+<PackageReference Include="Refit" />
+<PackageReference Include="Akavache.Sqlite3" />
+<PackageReference Include="Akavache.SystemTextJson" />
 
 
 

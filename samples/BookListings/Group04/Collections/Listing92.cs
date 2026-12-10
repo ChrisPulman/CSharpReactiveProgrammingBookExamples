@@ -1,6 +1,6 @@
 using System.Reactive.Concurrency;
-using PrimitiveDictionary = CP.Primitives.Collections.QuaternaryDictionary<string, BookListings.Collections.UserSession>;
-using ReactiveDictionary = CP.Reactive.Collections.QuaternaryDictionary<string, BookListings.Collections.UserSession>;
+using PrimitiveDictionary = ReactiveList.Collections.QuaternaryDictionary<string, BookListings.Collections.UserSession>;
+using ReactiveDictionary = ReactiveList.Reactive.Collections.QuaternaryDictionary<string, BookListings.Collections.UserSession>;
 
 namespace BookListings.Collections;
 

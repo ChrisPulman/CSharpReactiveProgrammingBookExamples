@@ -7,15 +7,15 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="HashTableRx" Version="4.1.0" />
-    <PackageReference Include="IoT-Driver.SerialPortRx.Reactive" Version="2.0.0" />
-    <PackageReference Include="MQTTnet.Rx.Client" Version="5.2.0" />
-    <PackageReference Include="MQTTnet.Server" Version="5.2.0.1603" />
-    <PackageReference Include="IoT-Driver.ModbusRx.Reactive" Version="2.0.0" />
-    <PackageReference Include="ReactiveList" Version="5.5.0" />
-    <PackageReference Include="ReactiveList.Reactive" Version="5.5.0" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
-    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.2" />
+    <PackageReference Include="HashTableRx" />
+    <PackageReference Include="IoT-Driver.SerialPortRx.Reactive" />
+    <PackageReference Include="MQTTnet.Rx.Client" />
+    <PackageReference Include="MQTTnet.Server" />
+    <PackageReference Include="IoT-Driver.ModbusRx.Reactive" />
+    <PackageReference Include="ReactiveList" />
+    <PackageReference Include="ReactiveList.Reactive" />
+    <PackageReference Include="TUnit" />
+    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
   </ItemGroup>
   <ItemGroup>
     <Compile Remove="S7/**/*.cs" />

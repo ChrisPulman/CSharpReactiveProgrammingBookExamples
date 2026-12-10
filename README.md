@@ -12,7 +12,7 @@ dotnet build Examples.slnx --configuration Release --no-restore -warnaserror -m:
 dotnet test --solution Examples.slnx --configuration Release --max-parallel-test-modules 1
 ```
 
-The root `global.json` selects .NET SDK 10.0.401 and Microsoft.Testing.Platform. Package lock files preserve the release graph. Windows is required for the aggregate solution's WPF and Windows Forms projects. The portable family solutions can be used separately where their project target frameworks permit it. Native MAUI, Uno, WinUI and Android fragments identify the additional host/workload they require.
+The root `global.json` selects Microsoft.Testing.Platform; use an installed SDK that supports the projects' target frameworks. Package versions are managed in the root `Directory.Packages.props`, and package lock files preserve the release graph. Windows is required for the aggregate solution's WPF and Windows Forms projects. The portable family solutions can be used separately where their project target frameworks permit it. Native MAUI, Uno, WinUI and Android fragments identify the additional host/workload they require.
 
 | Family | Entry point | What to try |
 |---|---|---|

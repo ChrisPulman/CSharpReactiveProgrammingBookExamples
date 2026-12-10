@@ -10,7 +10,7 @@ public static class Composition
     public static InstanceGenericFirstDependencyResolver Create(HttpClient http, IBlobCache cache, Func<DateTimeOffset> now)
     {
         var resolver = new InstanceGenericFirstDependencyResolver();
-        var api = RestService.ForGenerated<ICatalogApi>(http, new RefitSettings(new SystemTextJsonContentSerializer()));
+        var api = RestService.ForGenerated<ICatalogApi>(http, CatalogJsonContext.Default);
         resolver.RegisterConstant<ICatalogApi>(api);
         resolver.RegisterConstant<IBlobCache>(cache);
         resolver.Register(() => new CatalogPipeline(api, cache, now));

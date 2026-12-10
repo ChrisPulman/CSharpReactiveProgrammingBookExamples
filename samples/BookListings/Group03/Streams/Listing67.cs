@@ -1,4 +1,4 @@
-using CP.Reactive.Collections;
+using ReactiveList.Reactive.Collections;
 using System.Reactive.Concurrency;
 
 namespace BookListings.Streams;

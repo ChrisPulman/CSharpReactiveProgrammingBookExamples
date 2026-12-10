@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors><IsTestProject>true</IsTestProject></PropertyGroup>
-  <ItemGroup><PackageReference Include="TUnit" Version="1.73.5" /><PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" /><ProjectReference Include="../Reactive/Mqtt.Reactive.csproj" /><Compile Include="../Tests/LoopbackTests.cs" Link="LoopbackTests.cs" /></ItemGroup>
+  <ItemGroup><PackageReference Include="TUnit" /><PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" /><ProjectReference Include="../Reactive/Mqtt.Reactive.csproj" /><Compile Include="../Tests/LoopbackTests.cs" Link="LoopbackTests.cs" /></ItemGroup>
 </Project>

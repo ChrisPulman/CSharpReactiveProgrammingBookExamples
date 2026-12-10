@@ -1,4 +1,3 @@
-using System.Reflection;
 using System.Windows;
 using ReactiveUI;
 
@@ -18,7 +17,6 @@ public partial class App : Application
     {
         RxAppBuilder.CreateReactiveUIBuilder()
             .WithWpf()
-            .WithViewsFromAssembly(Assembly.GetExecutingAssembly())
             .WithRegistration(locator => locator.RegisterLazySingleton<IScreen>(() => new AppBootstrapper()))
             .BuildApp();
     }

@@ -1,8 +1,14 @@
+using System.Text.Json.Serialization;
 using Refit;
 
 namespace BookListings.UI;
 
 public sealed record DeviceDto(string Id, string Name);
+
+[JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase)]
+[JsonSerializable(typeof(DeviceDto))]
+public sealed partial class DeviceJsonContext : JsonSerializerContext { }
+
 public interface IDeviceApi
 {
     [Get("/api/devices/{id}")]

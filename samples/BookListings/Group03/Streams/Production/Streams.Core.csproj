@@ -6,12 +6,12 @@
   <ItemGroup>
     <Compile Include="../Listing*.cs" Exclude="../ListingsTests.cs" />
     <Compile Include="../Models.cs" />
-    <PackageReference Include="System.Reactive" Version="7.0.0" />
-    <PackageReference Include="DynamicData" Version="9.4.33" />
-    <PackageReference Include="ReactiveList.Reactive" Version="5.5.0" />
-    <PackageReference Include="ReactiveUI.Reactive" Version="26.0.1" />
-    <PackageReference Include="ReactiveUI.SourceGenerators" Version="4.2.0" PrivateAssets="all" />
-    <PackageReference Include="IoT-Driver.S7PlcRx.Reactive" Version="2.0.0" />
-    <PackageReference Include="MQTTnet.Rx.Client" Version="5.2.0" />
+    <PackageReference Include="System.Reactive" />
+    <PackageReference Include="DynamicData" />
+    <PackageReference Include="ReactiveList.Reactive" />
+    <PackageReference Include="ReactiveUI.Reactive" />
+    <PackageReference Include="ReactiveUI.SourceGenerators" PrivateAssets="all" />
+    <PackageReference Include="IoT-Driver.S7PlcRx.Reactive" />
+    <PackageReference Include="MQTTnet.Rx.Client" />
   </ItemGroup>
 </Project>
