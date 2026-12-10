@@ -8,9 +8,9 @@
   </PropertyGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
-    <PackageReference Include="ReactiveUI.WPF" Version="26.0.1" />
-    <PackageReference Include="ReactiveUI.Blazor" Version="26.0.1" />
-    <PackageReference Include="System.Reactive" Version="7.0.0" />
+    <PackageReference Include="ReactiveUI.WPF" />
+    <PackageReference Include="ReactiveUI.Blazor" />
+    <PackageReference Include="System.Reactive" />
     <Compile Include="../Startup.cs" Link="Startup.cs" />
     <Compile Include="../AlarmPanel.cs" Link="AlarmPanel.cs" />
   </ItemGroup>

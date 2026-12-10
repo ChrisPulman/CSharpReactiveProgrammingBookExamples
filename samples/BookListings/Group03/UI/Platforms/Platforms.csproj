@@ -13,8 +13,8 @@
     <ProjectReference Include="Sample/PlatformSample.csproj" />
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
 
-    <PackageReference Include="TUnit" Version="1.72.10" />
-    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.2" />
+    <PackageReference Include="TUnit" />
+    <PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" />
   </ItemGroup>
 </Project>
 

@@ -12,7 +12,6 @@ public sealed class App : Application
         base.OnStartup(e);
         RxAppBuilder.CreateReactiveUIBuilder()
             .WithWpf()
-            .WithViewsFromAssembly(typeof(App).Assembly)
             .BuildApp();
         StartupConfigured = true;
     }

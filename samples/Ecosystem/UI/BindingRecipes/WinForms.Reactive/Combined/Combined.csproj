@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
 <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><LangVersion>14.0</LangVersion><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
-<ItemGroup><ProjectReference Include="../Standalone.csproj"/><ProjectReference Include="../../../Platforms/Winforms.Reactive/Example.csproj"/><PackageReference Include="ReactiveUI.Binding.SourceGenerators" Version="9.1.0" PrivateAssets="all"/></ItemGroup>
+<ItemGroup><ProjectReference Include="../Standalone.csproj"/><ProjectReference Include="../../../Platforms/Winforms.Reactive/Example.csproj"/><PackageReference Include="ReactiveUI.Binding.SourceGenerators" PrivateAssets="all"/></ItemGroup>
 </Project>

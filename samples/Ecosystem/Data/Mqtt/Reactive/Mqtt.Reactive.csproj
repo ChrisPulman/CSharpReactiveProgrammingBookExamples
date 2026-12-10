@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors><DefineConstants>$(DefineConstants);REACTIVE_TRACK</DefineConstants></PropertyGroup>
-  <ItemGroup><PackageReference Include="MQTTnet.Rx.Client.Reactive" Version="5.2.0" /><PackageReference Include="MQTTnet.Rx.Server.Reactive" Version="5.2.0" /></ItemGroup>
+  <ItemGroup><PackageReference Include="MQTTnet.Rx.Client.Reactive" /><PackageReference Include="MQTTnet.Rx.Server.Reactive" /></ItemGroup>
   <ItemGroup><Compile Include="../Shared/*.cs" Link="%(Filename)%(Extension)" /></ItemGroup>
 </Project>

@@ -6,9 +6,9 @@
     <ProjectReference Include="..\FactoryScope.Domain\FactoryScope.Domain.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveUI" Version="26.0.1" />
-    <PackageReference Include="DynamicData" Version="9.4.33" />
-    <PackageReference Include="ReactiveUI.Primitives" Version="9.0.0" />
+    <PackageReference Include="ReactiveUI" />
+    <PackageReference Include="DynamicData" />
+    <PackageReference Include="ReactiveUI.Primitives" />
   </ItemGroup>
 </Project>
 

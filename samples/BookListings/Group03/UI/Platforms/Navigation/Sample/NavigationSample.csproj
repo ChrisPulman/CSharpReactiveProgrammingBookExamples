@@ -7,7 +7,7 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CrissCross.WPF.Reactive" Version="5.0.1" />
+    <PackageReference Include="CrissCross.WPF.Reactive" />
     <Compile Include="../ShellViewModel.cs" Link="ShellViewModel.cs" />
   </ItemGroup>
 </Project>

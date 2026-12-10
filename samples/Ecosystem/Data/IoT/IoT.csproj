@@ -5,5 +5,5 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
-  <ItemGroup><PackageReference Include="IoT-Driver.Core" Version="2.0.0" /></ItemGroup>
+  <ItemGroup><PackageReference Include="IoT-Driver.Core" /></ItemGroup>
 </Project>

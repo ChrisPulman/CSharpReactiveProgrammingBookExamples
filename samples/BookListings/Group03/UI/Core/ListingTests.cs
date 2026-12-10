@@ -54,7 +54,7 @@ public sealed class ListingTests
         using var handler = new DeviceHandler();
         using var http = new HttpClient(handler) { BaseAddress = new Uri("https://device.test") };
         var log = new List<string>();
-        var service = new DeviceService(RestService.For<IDeviceApi>(http), log.Add);
+        var service = new DeviceService(RestService.ForGenerated<IDeviceApi>(http, RefitSettings.ForJsonContext(DeviceJsonContext.Default)), log.Add);
         var device = await service.TryGetDeviceAsync("pump", CancellationToken.None);
         await Assert.That(device?.Name).IsEqualTo("Pump");
         await Assert.That(handler.LastPath).IsEqualTo("/api/devices/pump");

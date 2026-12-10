@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
-  <ItemGroup><PackageReference Include="ReactiveUI.Winforms.Reactive" Version="26.0.1" /></ItemGroup>
+  <ItemGroup><PackageReference Include="ReactiveUI.Winforms.Reactive" /></ItemGroup>
 </Project>

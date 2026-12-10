@@ -9,8 +9,8 @@
     <ProjectReference Include="..\FactoryScope.Infrastructure\FactoryScope.Infrastructure.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveUI.Primitives" Version="9.0.0" />
+    <PackageReference Include="ReactiveUI.Primitives" />
   </ItemGroup>
-<ItemGroup><PackageReference Include="TUnit" Version="1.72.10" /><PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.11.2" /></ItemGroup></Project>
+<ItemGroup><PackageReference Include="TUnit" /><PackageReference Include="Microsoft.Testing.Extensions.CodeCoverage" /></ItemGroup></Project>
 
 

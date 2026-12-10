@@ -22,7 +22,7 @@ public static class TelemetryWorkflow
         if (!read.Succeeded) throw new InvalidOperationException(read.Error);
         using var measurements = new Subject<Reading>();
         using var current = new SourceCache<Reading, string>(r => r.Tag);
-        using var history = new CP.Primitives.Collections.ReactiveList<Reading>();
+        using var history = new global::ReactiveList.Collections.ReactiveList<Reading>();
         using var accepted = measurements.Where(r => r.Good).Subscribe(r =>
         {
             current.AddOrUpdate(r);

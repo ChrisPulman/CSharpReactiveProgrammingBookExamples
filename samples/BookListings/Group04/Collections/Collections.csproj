@@ -7,10 +7,10 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveList" Version="5.5.0" />
-    <PackageReference Include="ReactiveList.Reactive" Version="5.5.0" />
-    <PackageReference Include="DynamicData" Version="9.4.33" />
-    <PackageReference Include="Microsoft.Reactive.Testing" Version="7.0.0" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
+    <PackageReference Include="ReactiveList" />
+    <PackageReference Include="ReactiveList.Reactive" />
+    <PackageReference Include="DynamicData" />
+    <PackageReference Include="Microsoft.Reactive.Testing" />
+    <PackageReference Include="TUnit" />
   </ItemGroup>
 </Project>

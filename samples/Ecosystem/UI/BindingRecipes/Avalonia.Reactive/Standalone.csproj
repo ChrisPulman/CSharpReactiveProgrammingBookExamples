@@ -1,4 +1,4 @@
 <Project Sdk="Microsoft.NET.Sdk">
 <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings><LangVersion>14.0</LangVersion></PropertyGroup>
-<ItemGroup><PackageReference Include="ReactiveUI.Binding.Avalonia.Reactive" Version="9.1.0"/><PackageReference Include="ReactiveUI.Binding.SourceGenerators" Version="9.1.0" PrivateAssets="all"/><Compile Include="../PersonModel.cs" Link="PersonModel.cs"/><Compile Remove="Combined/**/*.cs"/></ItemGroup>
+<ItemGroup><PackageReference Include="ReactiveUI.Binding.Avalonia.Reactive"/><PackageReference Include="ReactiveUI.Binding.SourceGenerators" PrivateAssets="all"/><Compile Include="../PersonModel.cs" Link="PersonModel.cs"/><Compile Remove="Combined/**/*.cs"/></ItemGroup>
 </Project>

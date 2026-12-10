@@ -8,9 +8,9 @@
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveUI.Reactive" Version="26.0.1" />
-    <PackageReference Include="ReactiveUI.SourceGenerators" Version="4.2.0" />
-    <PackageReference Include="Microsoft.Reactive.Testing" Version="7.0.0" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
+    <PackageReference Include="ReactiveUI.Reactive" />
+    <PackageReference Include="ReactiveUI.SourceGenerators" />
+    <PackageReference Include="Microsoft.Reactive.Testing" />
+    <PackageReference Include="TUnit" />
   </ItemGroup>
 </Project>

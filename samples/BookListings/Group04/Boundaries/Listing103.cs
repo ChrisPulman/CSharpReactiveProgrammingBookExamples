@@ -1,5 +1,5 @@
-using CP.Primitives.Collections;
-using CP.Primitives.Views;
+using ReactiveList.Collections;
+using ReactiveList.Views;
 using ReactiveUI.Primitives.Concurrency;
 using System.Collections.ObjectModel;
 

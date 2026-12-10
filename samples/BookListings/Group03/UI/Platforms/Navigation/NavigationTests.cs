@@ -22,7 +22,7 @@ public sealed class NavigationTests
                 var dispatcher = Dispatcher.CurrentDispatcher;
                 RxAppBuilder.CreateReactiveUIBuilder().WithWpf()
                     .WithMainThreadScheduler(System.Reactive.Concurrency.ImmediateScheduler.Instance)
-                    .WithViewsFromAssembly(typeof(ShellViewModel).Assembly).BuildApp();
+                    .BuildApp();
                 ReactiveUI.Reactive.RxSchedulers.MainThreadScheduler = System.Reactive.Concurrency.ImmediateScheduler.Instance;
                 AppLocator.CurrentMutable.RegisterConstant(new AlarmListViewModel());
                 AppLocator.CurrentMutable.Register(() => new AlarmListView(), typeof(ReactiveUI.Binding.Reactive.IViewFor<AlarmListViewModel>));

@@ -11,6 +11,6 @@
   <ItemGroup>
     <ProjectReference Include="Sample/NavigationSample.csproj" />
     <Compile Include="NavigationTests.cs" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
+    <PackageReference Include="TUnit" />
   </ItemGroup>
 </Project>

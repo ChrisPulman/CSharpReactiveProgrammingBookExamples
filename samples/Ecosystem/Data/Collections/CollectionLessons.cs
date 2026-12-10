@@ -23,8 +23,8 @@ public static class CollectionLessons
 
     public static int LeanList()
     {
-        using var source = new CP.Primitives.Collections.ReactiveList<int>();
-        using var subscription = source.Stream.Subscribe(new ActionObserver<CP.Primitives.Core.CacheNotify<int>>(_ => { }));
+        using var source = new global::ReactiveList.Collections.ReactiveList<int>();
+        using var subscription = source.Stream.Subscribe(new ActionObserver<global::ReactiveList.Core.CacheNotify<int>>(_ => { }));
         source.Add(10);
         source.AddRange([20, 30]);
         return source.Count;
@@ -32,7 +32,7 @@ public static class CollectionLessons
 
     public static int ReactiveList()
     {
-        using var source = new CP.Reactive.Collections.ReactiveList<int>();
+        using var source = new global::ReactiveList.Reactive.Collections.ReactiveList<int>();
         using var subscription = source.Stream.Subscribe(_ => { });
         source.Add(10);
         source.AddRange([20, 30]);
@@ -69,9 +69,9 @@ public static class CollectionLessons
 
     public static int LeanDetach()
     {
-        using var source = new CP.Primitives.Collections.ReactiveList<int>();
+        using var source = new global::ReactiveList.Collections.ReactiveList<int>();
         var notifications = 0;
-        var subscription = source.Stream.Subscribe(new ActionObserver<CP.Primitives.Core.CacheNotify<int>>(_ => notifications++));
+        var subscription = source.Stream.Subscribe(new ActionObserver<global::ReactiveList.Core.CacheNotify<int>>(_ => notifications++));
         source.Add(1);
         subscription.Dispose();
         var before = notifications;

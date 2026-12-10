@@ -7,11 +7,11 @@
     <RefitGeneratedRequestBuilding>true</RefitGeneratedRequestBuilding>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Akavache" Version="13.0.0" />
-    <PackageReference Include="Akavache.Sqlite3" Version="13.0.0" />
-    <PackageReference Include="Akavache.SystemTextJson" Version="13.0.0" />
-    <PackageReference Include="Refit" Version="16.3.0" />
-    <PackageReference Include="TUnit" Version="1.72.10" />
+    <PackageReference Include="Akavache" />
+    <PackageReference Include="Akavache.Sqlite3" />
+    <PackageReference Include="Akavache.SystemTextJson" />
+    <PackageReference Include="Refit" />
+    <PackageReference Include="TUnit" />
   </ItemGroup>
 </Project>
 

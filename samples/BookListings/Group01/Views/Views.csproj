@@ -9,8 +9,8 @@
     <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveUI.Wpf.Reactive" Version="26.0.1" />
-    <PackageReference Include="ReactiveUI.Binding.Reactive" Version="9.1.0" />
+    <PackageReference Include="ReactiveUI.Wpf.Reactive" />
+    <PackageReference Include="ReactiveUI.Binding.Reactive" />
   </ItemGroup>
 </Project>
 

@@ -8,7 +8,7 @@
     <ProjectReference Include="..\FactoryScope.Infrastructure\FactoryScope.Infrastructure.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="ReactiveUI.Primitives" Version="9.0.0" />
+    <PackageReference Include="ReactiveUI.Primitives" />
   </ItemGroup>
 </Project>
 
