@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
 	  <ExtensionsHostingVersion>7.1.0</ExtensionsHostingVersion>
 	  <CrissCrossVersion>6.1.0</CrissCrossVersion>
-	  <PrimitivesVersion>10.4.1</PrimitivesVersion>
+	  <PrimitivesVersion>11.1.0</PrimitivesVersion>
 	  <ReactiveUIVersion>28.1.0</ReactiveUIVersion>
 	  <AkavacheVersion>14.0.0</AkavacheVersion>
   </PropertyGroup>
